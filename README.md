@@ -1,142 +1,58 @@
 # OrderMind
 
-**Order feasibility, pricing and negotiation for packaging manufacturers**
+**Order feasibility and commercial decision support for packaging manufacturers**
 
-A customer asks for the same boxes as last time, delivered two days earlier.
-Can the factory meet the deadline? What would expedited delivery cost?
-How much room is there to negotiate?
+> Can we deliver 15,000 boxes to Tangier before Friday, include freight in the buyer’s price, and still earn a 15% contribution margin?
 
-OrderMind brings stock, materials, machine schedules, freight and contribution
-margin into one commercial decision. Sales and planning teams can compare
-offers, inspect the calculations and decide what to promise the customer.
+OrderMind helps commercial teams answer questions like this before they commit to a customer. It brings production, purchasing, logistics, and financial information together so the manager can see **what the factory can promise, what it will cost, and which terms might need to change**.
 
-[Four agents](#four-commercial-agents) · [Example order](#one-order-four-perspectives) · [Decision engine](#decision-engine) · [Quick start](#quick-start) · [Technical guide](TECHNICAL_GUIDE.md)
+A factory might have enough cardboard to produce the entire order, yet the only suitable printing machine is booked until Thursday. A faster carrier could still meet the deadline, but the extra freight cost could push the margin below 15%. OrderMind shows how these constraints affect one another and helps the manager find an offer that works for both sides.
 
-## Four commercial agents
+## How OrderMind evaluates an order
 
-The OrderMind architecture assigns four roles to a commercial assistant.
-Each role answers a different question about the same order.
-
-| Agent | Commercial question | Deliverable |
-| --- | --- | --- |
-| **Order Intake** | What exactly did the buyer request? | A structured order with source excerpts, verified design references and questions for missing details |
-| **Commercial Negotiation** | Which terms can we change while protecting the customer's priorities? | A comparison of feasible offers showing the effect of price, quantity and delivery date on margin |
-| **Contract and Policy Investigation** | Which agreement governs this offer? | Applicable clauses with the document version, effective date and source location, plus any conflicts requiring review |
-| **Commercial Follow-up** | What should we communicate next? | A clarification, counteroffer or internal approval draft for the manager to review |
-
-## One order, four perspectives
-
-An illustrative exchange with a packaging buyer in Morocco shows how the roles fit together.
-
-> Bonjour, nous souhaitons commander 15 000 cartons, comme la dernière fois.
-> Livraison à Tanger avant le 19 mars 2027. Notre budget maximum est de
-> 10 MAD par carton, transport compris.
-
-### 1. Order Intake
-
-The phrase *avant le 19 mars* makes **18 March** the last acceptable delivery
-date. The 10 MAD ceiling includes freight. The phrase *comme la dernière fois*
-identifies a previous design, so the manager must select the buyer before
-the assistant can investigate the order history.
-
-### 2. Commercial Negotiation
-
-The buyer has two constraints. To find out which one is easier to relax,
-compare the earliest delivery within budget with the lowest viable price
-that meets the deadline. The factory engine checks each option against
-available materials, machine time, transport and the margin requirement.
-
-### 3. Contract and Policy Investigation
-
-Before offering a discount, check the agreement in force for the selected
-customer. Trace the applicable price and freight terms to their clauses.
-If an amendment conflicts with the general policy, flag the discrepancy for
-the manager before quoting.
-
-### 4. Commercial Follow-up
-
-If the original terms cannot be met together, a manager can review a
-clarification like this one before making a commitment.
-
-> Bonjour, pour vos 15 000 cartons à destination de Tanger, quelle est votre
-> priorité si un ajustement est nécessaire : une livraison au plus tard le
-> 18 mars ou le maintien du plafond de 10 MAD par carton, transport compris ?
-
-## Decision engine
-
-The engine checks the original request and revised offers using the same
-business rules. The commercial manager retains authority over approvals,
-customer communications and commitments.
-
-```mermaid
-flowchart LR
-    A[Order terms] --> B[Buyer and design]
-    B --> C[Finished stock]
-    C -->|Shortfall| D[Materials and procurement]
-    D --> E[Production schedule]
-    C -->|Stock covers order| F[Delivery plan]
-    E --> F
-    F --> G[Costs and margin]
-    G --> H[Recommendation and evidence]
-```
-
-| Recommendation | Meaning |
+| Business question | What OrderMind checks |
 | --- | --- |
-| **ACCEPT** | The evaluated terms meet the applicable requirements. |
-| **RENEGOTIATE** | A verified change to the offer makes it viable. |
-| **NEEDS_CLARIFICATION** | Essential information is missing from the request. |
-| **REVIEW** | An approval or unresolved operational question requires human judgment. |
-| **REJECT** | The engine found no acceptable solution under the applicable rules. |
+| How many boxes do we need to produce? | Finished stock that matches the requested design, after accounting for quantities reserved for other customers. |
+| Can we get the materials in time? | Raw material requirements, available supplies, shortages, and supplier lead times. |
+| Can we fit the order into production? | Required operations, suitable machines, available time slots, and commitments to other customers. |
+| Can we meet the delivery deadline? | When the goods will be ready, which carriers can collect them, transit times, and freight charges. |
+| Is the order profitable? | Expected revenue, material and production costs, freight, and the resulting contribution margin. |
+| What can we offer under the agreement? | Customer-specific prices, discounts, delivery conditions, and exceptions that require approval. |
 
-## Quick start
+The manager receives a recommendation with the reasons behind it. A feasible, profitable order can be **accepted**. If changing the quantity, price, or delivery terms would make it viable, OrderMind recommends **renegotiation**. If no acceptable alternative exists, it recommends **rejection**. Missing information triggers a **clarification request**, while exceptions such as overtime go to **human review**. If no viable offer reaches the 15% margin threshold, the engine recommends rejection.
 
-The local edition includes a browser workspace and a fictional factory in
-Casablanca with 100 customer requests. Each evaluation starts from the same
-7 March 2027 snapshot. Comparing scenarios leaves inventory and machine
-capacity unchanged.
+## The four commercial agents in one example
 
-Use Windows PowerShell with Git, Python 3.11 and PostgreSQL 18 command-line
-tools on PATH.
+The four agents share one commercial workflow. This example follows a single order from an informal request to a counteroffer the manager can review.
 
-```powershell
-git clone https://github.com/HamzaSabbar/OrderMind.git
-Set-Location OrderMind
-.\scripts\setup.ps1
-.\scripts\start.ps1
-```
+### 1. Intelligent Order Intake Agent
 
-Open the [dashboard](http://127.0.0.1:8000/), [order form](http://127.0.0.1:8000/intake)
-or [API documentation](http://127.0.0.1:8000/docs). Keep the terminal open.
+> “We need 15,000 of the same boxes as last time, delivered to Tangier before Friday. Our limit is 10 MAD per box, shipping included.”
 
-### Try a verified example
+The intake agent turns an informal customer message into a draft order. It suggests matching accounts. Once the manager selects the buyer, it checks previous deliveries and looks up the product design behind “the same boxes as last time.” If the buyer recently ordered two different designs, it asks the manager to confirm which one applies.
 
-1. Select customer **C007** and product **BOX005**.
-2. Enter **3,000 boxes** for delivery to **Fez** by **19 March 2027**.
-3. Set a ceiling of **4.35 MAD per box**, include freight and choose automatic pricing.
-4. Select **Preview** and inspect the price and margin breakdown.
+The draft records the quantity, destination, deadline, and price ceiling. It also captures that freight is included in the 10 MAD limit, a detail that directly affects profitability. The manager can see which details came from the message, which came from order history, and which still need confirmation.
 
-The reference result is **4.12 MAD per box** with a **31.62% contribution
-margin**. Save an evaluation to compare alternative terms against the original.
+### 2. Contract and Policy Investigation Agent
 
-## Engineering
+> “Does our agreement allow us to deliver this order in two shipments?”
 
-| Component | Technology |
-| --- | --- |
-| Browser workspace | Jinja2, HTML, CSS, JavaScript, SVG |
-| Application and APIs | Python 3.11, FastAPI, Uvicorn, Pydantic |
-| Commercial calculations | Python services and decimal arithmetic |
-| Persistence | PostgreSQL 18, SQLAlchemy, Psycopg, Alembic |
-| Supplier and carrier simulators | HTTPX and REST APIs |
-| Intake orchestration | Asyncio, structured tool calls, evidence validation and a provider-neutral adapter |
-| Verification | Pytest, Playwright, Ruff |
+The agent checks the customer’s contract, amendments, and applicable commercial policies. It identifies the clauses governing split deliveries, notice periods, penalties, and approval requirements. Each finding points back to the relevant document and clause so the manager can verify it.
 
-The browser uses manual intake. The offline intake tests use a scripted
-model and require no API credentials. The [technical guide](TECHNICAL_GUIDE.md)
-covers configuration, data boundaries, service interfaces and verification.
+For example, an agreement might allow split shipments only with the buyer’s written consent. The agent highlights that condition before the team proposes a revised schedule. If two documents conflict, it flags the issue for review.
 
-With the local services running, use a second PowerShell window in the project directory.
+### 3. Commercial Negotiation Agent
 
-```powershell
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\ruff.exe check app scripts tests migrations
-```
+> “Keep the price at 10 MAD including freight. How many boxes can we deliver before Friday?”
+
+The negotiation agent identifies what prevents the original order from going ahead and explores changes that respect the buyer’s priorities. If production capacity is the bottleneck, it might compare a smaller first shipment with a later delivery of the full order.
+
+OrderMind checks each proposal against production capacity, delivery options, costs, and commercial rules. The agent then explains the trade-offs. Two shipments might keep the buyer’s packing line running, for example, while a single later shipment could save freight costs and preserve the factory’s margin.
+
+### 4. Commercial Follow-up Agent
+
+> “Draft a reply asking the buyer to approve the split delivery.”
+
+The follow-up agent turns the recommendation into a draft for the right audience. It prepares a quotation for an accepted order, asks targeted questions when information is missing, or drafts a counteroffer using verified quantities, prices, and dates. If the factory needs overtime approval, it prepares an internal request explaining the additional cost and the deadline at stake.
+
+For the Tangier order, the agent uses the verified delivery schedule and asks the buyer for written consent if the contract requires it. **The commercial manager decides what to offer and approves every message before it is sent.**
