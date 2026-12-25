@@ -61,5 +61,5 @@ cover 1,608,000 boxes. The outcomes were 28 ACCEPT, 21 RENEGOTIATE,
    questions, then provide the site details and check the approval requirement.
 
 Steps that save data create workspace history. Use the
-[repeatable release checks](../../README.md#mvp-011-release-checks-phase-12)
+[repeatable release checks](../../TECHNICAL_GUIDE.md#mvp-011-release-checks-phase-12)
 for isolated verification instead of saving demonstration records.

@@ -18,7 +18,7 @@ Phase 12 adds repeatable acceptance checks and a release assessment.
 
 ## Release validation
 
-The [release checks](../README.md#mvp-011-release-checks-phase-12) run
+The [release checks](../TECHNICAL_GUIDE.md#mvp-011-release-checks-phase-12) run
 against the local project cluster and both simulators. The end-to-end
 browser test starts a separate instance of the application on an ephemeral
 loopback port. It directs workspace transactions to a disposable database
@@ -109,7 +109,7 @@ check before resubmitting.
 
 ## HTTP evaluation lifecycle
 
-The [API guide](../README.md#intake-and-history-api-mvp-011-phase-7)
+The [API guide](../TECHNICAL_GUIDE.md#intake-and-history-api-mvp-011-phase-7)
 lists all operations and includes a two-version example. Preview responses
 can contain either an early validation result or a complete quoted result.
 Direct requests and draft previews never save history.
