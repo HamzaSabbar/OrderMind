@@ -1,0 +1,101 @@
+order_id,batch_id,received_at,customer_id,product_id,product_description,quantity,delivery_deadline,deadline_inclusive,destination,max_unit_price,proposed_unit_price,currency,shipping_included,product_resolution,history_id,clarification_required,missing_fields,source_format,source_path
+CMD001,BATCH-20270307,2027-03-07T08:00:00+00:00,C001,BOX001,Same as previous order,50000,2027-03-15,false,Tangier,10.0,6.99,MAD,true,previous_order,H00100,false,,email,03_requests/emails/CMD001.eml
+CMD002,BATCH-20270307,2027-03-07T08:00:00+00:00,C002,BOX007,Parts crate Classic,14000,2027-03-16,true,Casablanca,16.4,15.05,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD002.pdf
+CMD003,BATCH-20270307,2027-03-07T08:00:00+00:00,C040,BOX007,Parts crate Classic,14000,2027-03-16,true,Meknes,17.22,15.8,MAD,true,explicit,,false,,json,03_requests/json/CMD003.json
+CMD004,BATCH-20270307,2027-03-07T08:00:00+00:00,C004,BOX003,Dispatch case Classic,18000,2027-03-11,true,Marrakesh,9.11,8.36,MAD,false,explicit,,false,,email,03_requests/emails/CMD004.eml
+CMD005,BATCH-20270307,2027-03-07T08:00:00+00:00,C005,BOX003,Dispatch case Classic,18000,2027-03-11,true,Agadir,9.31,8.54,MAD,false,explicit,,false,,email,03_requests/emails/CMD005.eml
+CMD006,BATCH-20270307,2027-03-07T08:00:00+00:00,C006,BOX008,Export case Classic,10000,2027-03-19,true,Kenitra,7.92,17.57,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD006.pdf
+CMD007,BATCH-20270307,2027-03-07T08:00:00+00:00,C007,BOX005,Cosmetic mailer Classic,3000,2027-03-19,true,Fez,4.35,3.99,MAD,false,explicit,,false,,json,03_requests/json/CMD007.json
+CMD008,BATCH-20270307,2027-03-07T08:00:00+00:00,C008,BOX017,Parts crate Select,38000,2027-03-08,true,Meknes,19.0,16.1,MAD,true,explicit,,false,,email,03_requests/emails/CMD008.eml
+CMD009,BATCH-20270307,2027-03-07T08:00:00+00:00,C009,BOX008,Same as previous order,3000,2027-03-17,true,Oujda,17.22,18.72,MAD,true,previous_order,H00900,false,,pdf,03_requests/purchase_orders/CMD009.pdf
+CMD010,BATCH-20270307,2027-03-07T08:00:00+00:00,C010,BOX006,Gift shipper Classic,13000,2027-03-21,false,El Jadida,5.19,4.94,MAD,true,explicit,,false,,json,03_requests/json/CMD010.json
+CMD011,BATCH-20270307,2027-03-07T08:00:00+00:00,C011,BOX018,Export case Select,2000,2027-03-15,true,Tetouan,11.74,18.94,MAD,true,explicit,,false,,email,03_requests/emails/CMD011.eml
+CMD012,BATCH-20270307,2027-03-07T08:00:00+00:00,C012,BOX010,Shelf case Classic,31000,2027-03-12,true,Settat,8.42,8.42,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD012.pdf
+CMD013,BATCH-20270307,2027-03-07T08:00:00+00:00,C013,BOX002,Same as previous order,12500,2027-03-15,true,Tangier,7.4,6.27,MAD,true,previous_order,H01300,false,,json,03_requests/json/CMD013.json
+CMD014,BATCH-20270307,2027-03-07T08:00:00+00:00,C014,BOX004,Beverage case Classic,13000,2027-03-19,false,Casablanca,12.5,10.59,MAD,true,explicit,,false,,email,03_requests/emails/CMD014.eml
+CMD015,BATCH-20270307,2027-03-07T08:00:00+00:00,C015,,Our usual export packaging,10000,2027-03-13,false,Rabat,7.91,,MAD,true,unresolved,,true,product_id,email,03_requests/emails/CMD015.eml
+CMD016,BATCH-20270307,2027-03-07T08:00:00+00:00,C016,BOX005,Cosmetic mailer Classic,20000,2027-03-14,true,Marrakesh,4.79,4.06,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD016.pdf
+CMD017,BATCH-20270307,2027-03-07T08:00:00+00:00,C017,BOX009,Same as previous order,24500,2027-03-13,true,Agadir,12.52,11.38,MAD,true,previous_order,H01700,false,,json,03_requests/json/CMD017.json
+CMD018,BATCH-20270307,2027-03-07T08:00:00+00:00,C018,BOX007,Parts crate Classic,15000,2027-03-15,false,Kenitra,12.6,,MAD,,explicit,,true,transport_included,email,03_requests/emails/CMD018.eml
+CMD019,BATCH-20270307,2027-03-07T08:00:00+00:00,C019,BOX030,Shelf case Eco,9000,2027-03-15,true,Fez,10.11,9.19,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD019.pdf
+CMD020,BATCH-20270307,2027-03-07T08:00:00+00:00,C020,BOX024,Beverage case Eco,21000,2027-03-16,true,Meknes,12.35,11.23,MAD,true,explicit,,false,,json,03_requests/json/CMD020.json
+CMD021,BATCH-20270307,2027-03-07T08:00:00+00:00,C021,BOX027,Parts crate Eco,17500,2027-03-18,false,Oujda,,16.41,MAD,true,explicit,,true,max_unit_price,email,03_requests/emails/CMD021.eml
+CMD022,BATCH-20270307,2027-03-07T08:00:00+00:00,C022,BOX023,Same as previous order,20500,2027-03-13,false,El Jadida,10.89,9.23,MAD,false,previous_order,H02200,false,,pdf,03_requests/purchase_orders/CMD022.pdf
+CMD023,BATCH-20270307,2027-03-07T08:00:00+00:00,C023,BOX001,Produce case Classic,30000,2027-03-15,true,Tetouan,7.0,7.25,MAD,true,explicit,,false,,json,03_requests/json/CMD023.json
+CMD024,BATCH-20270307,2027-03-07T08:00:00+00:00,C024,BOX012,Retail carton Select,50000,2027-03-19,true,Settat,3.78,6.09,MAD,false,explicit,,false,,email,03_requests/emails/CMD024.eml
+CMD025,BATCH-20270307,2027-03-07T08:00:00+00:00,C025,BOX002,Retail carton Classic,27500,2027-03-09,false,Marrakesh,7.25,6.14,MAD,true,explicit,,false,,email,03_requests/emails/CMD025.eml
+CMD026,BATCH-20270307,2027-03-07T08:00:00+00:00,C026,BOX002,Same as previous order,18500,2027-03-13,true,El Jadida,5.45,5.92,MAD,false,previous_order,H02600,false,,pdf,03_requests/purchase_orders/CMD026.pdf
+CMD027,BATCH-20270307,2027-03-07T08:00:00+00:00,C027,BOX012,Retail carton Select,23500,2027-03-12,true,El Jadida,6.52,6.39,MAD,true,explicit,,false,,json,03_requests/json/CMD027.json
+CMD028,BATCH-20270307,2027-03-07T08:00:00+00:00,C028,BOX002,Retail carton Classic,9500,2027-03-19,true,Kenitra,6.08,5.96,MAD,false,explicit,,false,,email,03_requests/emails/CMD028.eml
+CMD029,BATCH-20270307,2027-03-07T08:00:00+00:00,C029,BOX019,Appliance case Select,22500,2027-03-13,false,Fez,11.63,11.08,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD029.pdf
+CMD030,BATCH-20270307,2027-03-07T08:00:00+00:00,C030,BOX007,Same as previous order,21500,2027-03-17,true,Agadir,16.32,16.0,MAD,true,previous_order,H03000,false,,json,03_requests/json/CMD030.json
+CMD031,BATCH-20270307,2027-03-07T08:00:00+00:00,C031,BOX018,Export case Select,11500,2027-03-14,true,Fez,17.54,19.06,MAD,true,explicit,,false,,email,03_requests/emails/CMD031.eml
+CMD032,BATCH-20270307,2027-03-07T08:00:00+00:00,C032,,Our usual export packaging,23000,2027-03-15,true,Meknes,8.61,,MAD,true,unresolved,,true,product_id,pdf,03_requests/purchase_orders/CMD032.pdf
+CMD033,BATCH-20270307,2027-03-07T08:00:00+00:00,C033,BOX025,Cosmetic mailer Eco,8500,2027-03-14,true,Kenitra,3.7,4.57,MAD,true,explicit,,false,,json,03_requests/json/CMD033.json
+CMD034,BATCH-20270307,2027-03-07T08:00:00+00:00,C034,BOX003,Dispatch case Classic,28000,2027-03-16,true,Tetouan,10.2,9.27,MAD,true,explicit,,false,,email,03_requests/emails/CMD034.eml
+CMD035,BATCH-20270307,2027-03-07T08:00:00+00:00,C035,BOX025,Cosmetic mailer Eco,10500,2027-03-20,false,Casablanca,4.53,4.53,MAD,true,explicit,,false,,email,03_requests/emails/CMD035.eml
+CMD036,BATCH-20270307,2027-03-07T08:00:00+00:00,C036,BOX001,Same as previous order,19500,2027-03-17,false,Kenitra,6.49,7.05,MAD,true,previous_order,H03600,false,,pdf,03_requests/purchase_orders/CMD036.pdf
+CMD037,BATCH-20270307,2027-03-07T08:00:00+00:00,C037,BOX010,Shelf case Classic,2000,2027-03-16,true,Casablanca,8.64,8.23,MAD,true,explicit,,false,,json,03_requests/json/CMD037.json
+CMD038,BATCH-20270307,2027-03-07T08:00:00+00:00,C038,BOX026,Gift shipper Eco,18000,2027-03-14,true,Casablanca,5.44,5.18,MAD,false,explicit,,false,,email,03_requests/emails/CMD038.eml
+CMD039,BATCH-20270307,2027-03-07T08:00:00+00:00,C039,BOX025,Cosmetic mailer Eco,4500,2027-03-11,false,Fez,,4.81,MAD,true,explicit,,true,max_unit_price,pdf,03_requests/purchase_orders/CMD039.pdf
+CMD040,BATCH-20270307,2027-03-07T08:00:00+00:00,C003,BOX029,Appliance case Eco,5000,2027-03-12,true,Rabat,9.1,11.23,MAD,false,explicit,,false,,json,03_requests/json/CMD040.json
+CMD041,BATCH-20270307,2027-03-07T08:00:00+00:00,C041,BOX023,Dispatch case Eco,12000,2027-03-10,true,Tangier,9.77,9.77,MAD,true,explicit,,false,,email,03_requests/emails/CMD041.eml
+CMD042,BATCH-20270307,2027-03-07T08:00:00+00:00,C042,BOX022,Retail carton Eco,14000,2027-03-16,true,El Jadida,7.36,6.69,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD042.pdf
+CMD043,BATCH-20270307,2027-03-07T08:00:00+00:00,C043,BOX012,Retail carton Select,6000,2027-03-18,true,Oujda,6.9,6.57,MAD,true,explicit,,false,,json,03_requests/json/CMD043.json
+CMD044,BATCH-20270307,2027-03-07T08:00:00+00:00,C044,BOX022,Same as previous order,57500,2027-03-13,true,Rabat,5.81,6.02,MAD,false,previous_order,H04400,false,,email,03_requests/emails/CMD044.eml
+CMD045,BATCH-20270307,2027-03-07T08:00:00+00:00,C045,BOX014,Beverage case Select,7500,2027-03-12,true,Tangier,10.36,10.16,MAD,false,explicit,,false,,email,03_requests/emails/CMD045.eml
+CMD046,BATCH-20270307,2027-03-07T08:00:00+00:00,C046,BOX002,Retail carton Classic,5000,2027-03-10,true,Oujda,7.74,6.56,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD046.pdf
+CMD047,BATCH-20270307,2027-03-07T08:00:00+00:00,C047,BOX030,Shelf case Eco,6500,2027-03-17,false,Kenitra,9.57,9.11,MAD,true,explicit,,false,,json,03_requests/json/CMD047.json
+CMD048,BATCH-20270307,2027-03-07T08:00:00+00:00,C048,,Our usual export packaging,20500,2027-03-20,true,Oujda,8.2,,MAD,true,unresolved,,true,product_id,email,03_requests/emails/CMD048.eml
+CMD049,BATCH-20270307,2027-03-07T08:00:00+00:00,C049,BOX017,Same as previous order,26000,2027-03-19,true,Casablanca,9.72,15.68,MAD,false,previous_order,H04900,false,,pdf,03_requests/purchase_orders/CMD049.pdf
+CMD050,BATCH-20270307,2027-03-07T08:00:00+00:00,C050,BOX017,Parts crate Select,9000,2027-03-17,true,Fez,15.4,15.96,MAD,true,explicit,,false,,json,03_requests/json/CMD050.json
+CMD051,BATCH-20270307,2027-03-07T08:00:00+00:00,C010,BOX025,Cosmetic mailer Eco,14500,2027-03-18,true,El Jadida,5.52,4.68,MAD,true,explicit,,false,,email,03_requests/emails/CMD051.eml
+CMD052,BATCH-20270307,2027-03-07T08:00:00+00:00,C033,BOX006,Gift shipper Classic,7000,2027-03-16,true,Kenitra,3.91,4.83,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD052.pdf
+CMD053,BATCH-20270307,2027-03-07T08:00:00+00:00,C020,BOX018,Export case Select,6500,2027-03-14,true,Meknes,22.89,19.4,MAD,false,explicit,,false,,json,03_requests/json/CMD053.json
+CMD054,BATCH-20270307,2027-03-07T08:00:00+00:00,C034,BOX018,Same as previous order,21500,2027-03-15,false,Tetouan,18.56,19.23,MAD,true,previous_order,H03400,false,,email,03_requests/emails/CMD054.eml
+CMD055,BATCH-20270307,2027-03-07T08:00:00+00:00,C021,BOX025,Cosmetic mailer Eco,4500,2027-03-13,true,Oujda,5.08,4.98,MAD,true,explicit,,false,,email,03_requests/emails/CMD055.eml
+CMD056,BATCH-20270307,2027-03-07T08:00:00+00:00,C011,BOX001,Produce case Classic,4000,2027-03-20,true,Tetouan,6.92,,MAD,,explicit,,true,transport_included,pdf,03_requests/purchase_orders/CMD056.pdf
+CMD057,BATCH-20270307,2027-03-07T08:00:00+00:00,C016,BOX004,Same as previous order,57500,2027-03-11,true,Marrakesh,12.68,10.75,MAD,true,previous_order,H01600,false,,json,03_requests/json/CMD057.json
+CMD058,BATCH-20270307,2027-03-07T08:00:00+00:00,C028,BOX007,Parts crate Classic,3500,2027-03-12,true,Kenitra,14.92,15.46,MAD,false,explicit,,false,,email,03_requests/emails/CMD058.eml
+CMD059,BATCH-20270307,2027-03-07T08:00:00+00:00,C050,BOX001,Produce case Classic,26000,2027-03-14,true,Fez,8.02,7.29,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD059.pdf
+CMD060,BATCH-20270307,2027-03-07T08:00:00+00:00,C046,BOX009,Appliance case Classic,4500,2027-03-12,false,Oujda,11.29,11.07,MAD,false,explicit,,false,,json,03_requests/json/CMD060.json
+CMD061,BATCH-20270307,2027-03-07T08:00:00+00:00,C044,BOX022,Same as previous order,5500,2027-03-14,false,Rabat,6.42,6.29,MAD,true,previous_order,H04400,false,,email,03_requests/emails/CMD061.eml
+CMD062,BATCH-20270307,2027-03-07T08:00:00+00:00,C027,BOX011,Produce case Select,5000,2027-03-11,true,El Jadida,7.76,7.39,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD062.pdf
+CMD063,BATCH-20270307,2027-03-07T08:00:00+00:00,C017,BOX015,Cosmetic mailer Select,25000,2027-03-13,true,Agadir,4.91,4.68,MAD,true,explicit,,false,,json,03_requests/json/CMD063.json
+CMD064,BATCH-20270307,2027-03-07T08:00:00+00:00,C037,BOX029,Appliance case Eco,32000,2027-03-17,true,Casablanca,,11.48,MAD,false,explicit,,true,max_unit_price,email,03_requests/emails/CMD064.eml
+CMD065,BATCH-20270307,2027-03-07T08:00:00+00:00,C019,BOX002,Retail carton Classic,3500,2027-03-21,false,Fez,6.13,5.84,MAD,false,explicit,,false,,email,03_requests/emails/CMD065.eml
+CMD066,BATCH-20270307,2027-03-07T08:00:00+00:00,C018,BOX005,Cosmetic mailer Classic,15000,2027-03-14,true,Kenitra,4.46,4.25,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD066.pdf
+CMD067,BATCH-20270307,2027-03-07T08:00:00+00:00,C048,,Our usual export packaging,6000,2027-03-15,true,Oujda,7.91,,MAD,true,unresolved,,true,product_id,json,03_requests/json/CMD067.json
+CMD068,BATCH-20270307,2027-03-07T08:00:00+00:00,C006,BOX026,Same as previous order,7500,2027-03-15,true,Kenitra,5.42,5.31,MAD,true,previous_order,H00600,false,,email,03_requests/emails/CMD068.eml
+CMD069,BATCH-20270307,2027-03-07T08:00:00+00:00,C004,BOX019,Appliance case Select,3500,2027-03-13,true,Marrakesh,10.7,11.09,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD069.pdf
+CMD070,BATCH-20270307,2027-03-07T08:00:00+00:00,C031,BOX012,Retail carton Select,6500,2027-03-10,false,Fez,7.05,6.41,MAD,true,explicit,,false,,json,03_requests/json/CMD070.json
+CMD071,BATCH-20270307,2027-03-07T08:00:00+00:00,C036,BOX010,Shelf case Classic,19000,2027-03-13,false,Kenitra,8.13,8.13,MAD,false,explicit,,false,,email,03_requests/emails/CMD071.eml
+CMD072,BATCH-20270307,2027-03-07T08:00:00+00:00,C026,BOX004,Beverage case Classic,1000,2027-03-17,true,El Jadida,12.37,10.48,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD072.pdf
+CMD073,BATCH-20270307,2027-03-07T08:00:00+00:00,C041,BOX030,Same as previous order,22500,2027-03-18,true,Tangier,9.31,8.87,MAD,false,previous_order,H04100,false,,json,03_requests/json/CMD073.json
+CMD074,BATCH-20270307,2027-03-07T08:00:00+00:00,C040,BOX019,Appliance case Select,37000,2027-03-18,true,Meknes,11.89,11.89,MAD,true,explicit,,false,,email,03_requests/emails/CMD074.eml
+CMD075,BATCH-20270307,2027-03-07T08:00:00+00:00,C038,BOX011,Produce case Select,5000,2027-03-17,true,Casablanca,6.82,7.07,MAD,false,explicit,,false,,email,03_requests/emails/CMD075.eml
+CMD076,BATCH-20270307,2027-03-07T08:00:00+00:00,C022,BOX006,Gift shipper Classic,39500,2027-03-18,true,El Jadida,4.4,4.56,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD076.pdf
+CMD077,BATCH-20270307,2027-03-07T08:00:00+00:00,C039,BOX027,Parts crate Eco,9500,2027-03-12,true,Fez,17.84,,MAD,,explicit,,true,transport_included,json,03_requests/json/CMD077.json
+CMD078,BATCH-20270307,2027-03-07T08:00:00+00:00,C023,BOX001,Produce case Classic,16500,2027-03-18,true,Tetouan,4.22,6.8,MAD,false,explicit,,false,,email,03_requests/emails/CMD078.eml
+CMD079,BATCH-20270307,2027-03-07T08:00:00+00:00,C024,BOX020,Same as previous order,7000,2027-03-19,false,Settat,8.77,8.77,MAD,false,previous_order,H02400,false,,pdf,03_requests/purchase_orders/CMD079.pdf
+CMD080,BATCH-20270307,2027-03-07T08:00:00+00:00,C005,BOX005,Cosmetic mailer Classic,15500,2027-03-21,false,Agadir,3.72,3.86,MAD,false,explicit,,false,,json,03_requests/json/CMD080.json
+CMD081,BATCH-20270307,2027-03-07T08:00:00+00:00,C014,BOX002,Retail carton Classic,3000,2027-03-21,false,Casablanca,4.71,5.81,MAD,false,explicit,,false,,email,03_requests/emails/CMD081.eml
+CMD082,BATCH-20270307,2027-03-07T08:00:00+00:00,C029,BOX005,Cosmetic mailer Classic,57500,2027-03-13,true,Fez,4.56,4.34,MAD,true,explicit,,false,,pdf,03_requests/purchase_orders/CMD082.pdf
+CMD083,BATCH-20270307,2027-03-07T08:00:00+00:00,C045,,Our usual export packaging,34500,2027-03-17,true,Tangier,8.2,,MAD,true,unresolved,,true,product_id,json,03_requests/json/CMD083.json
+CMD084,BATCH-20270307,2027-03-07T08:00:00+00:00,C007,BOX019,Appliance case Select,10000,2027-03-11,true,Fez,11.04,11.04,MAD,false,explicit,,false,,email,03_requests/emails/CMD084.eml
+CMD085,BATCH-20270307,2027-03-07T08:00:00+00:00,C049,BOX017,Same as previous order,12500,2027-03-18,true,Casablanca,15.68,15.68,MAD,false,previous_order,H04900,false,,email,03_requests/emails/CMD085.eml
+CMD086,BATCH-20270307,2027-03-07T08:00:00+00:00,C030,BOX020,Shelf case Select,34000,2027-03-21,true,Agadir,8.6,8.6,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD086.pdf
+CMD087,BATCH-20270307,2027-03-07T08:00:00+00:00,C001,BOX003,Dispatch case Classic,10500,2027-03-15,true,Tangier,9.79,8.9,MAD,true,explicit,,false,,json,03_requests/json/CMD087.json
+CMD088,BATCH-20270307,2027-03-07T08:00:00+00:00,C032,BOX015,Cosmetic mailer Select,8000,2027-03-18,true,Meknes,4.42,4.58,MAD,true,explicit,,false,,email,03_requests/emails/CMD088.eml
+CMD089,BATCH-20270307,2027-03-07T08:00:00+00:00,C013,BOX007,Parts crate Classic,6500,2027-03-14,true,Tangier,17.78,15.07,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD089.pdf
+CMD090,BATCH-20270307,2027-03-07T08:00:00+00:00,C043,BOX009,Appliance case Classic,5000,2027-03-21,true,Oujda,,10.77,MAD,false,explicit,,true,max_unit_price,json,03_requests/json/CMD090.json
+CMD091,BATCH-20270307,2027-03-07T08:00:00+00:00,C002,BOX017,Parts crate Select,6500,2027-03-18,true,Casablanca,17.06,15.51,MAD,true,explicit,,false,,email,03_requests/emails/CMD091.eml
+CMD092,BATCH-20270307,2027-03-07T08:00:00+00:00,C035,BOX002,Same as previous order,11500,2027-03-18,true,Casablanca,5.49,5.69,MAD,false,previous_order,H03500,false,,pdf,03_requests/purchase_orders/CMD092.pdf
+CMD093,BATCH-20270307,2027-03-07T08:00:00+00:00,C012,BOX026,Gift shipper Eco,21000,2027-03-21,true,Settat,6.43,5.45,MAD,true,explicit,,false,,json,03_requests/json/CMD093.json
+CMD094,BATCH-20270307,2027-03-07T08:00:00+00:00,C042,,Our usual export packaging,3000,2027-03-10,true,El Jadida,8.2,,MAD,false,unresolved,,true,product_id,email,03_requests/emails/CMD094.eml
+CMD095,BATCH-20270307,2027-03-07T08:00:00+00:00,C009,BOX002,Retail carton Classic,10000,2027-03-15,true,Oujda,4.7,5.8,MAD,false,explicit,,false,,email,03_requests/emails/CMD095.eml
+CMD096,BATCH-20270307,2027-03-07T08:00:00+00:00,C025,BOX021,Produce case Eco,22500,2027-03-18,false,Marrakesh,8.5,7.2,MAD,false,explicit,,false,,pdf,03_requests/purchase_orders/CMD096.pdf
+CMD097,BATCH-20270307,2027-03-07T08:00:00+00:00,C015,BOX027,Same as previous order,10000,2027-03-18,true,Rabat,15.51,16.07,MAD,true,previous_order,H01500,false,,json,03_requests/json/CMD097.json
+CMD098,BATCH-20270307,2027-03-07T08:00:00+00:00,C003,BOX016,Gift shipper Select,23500,2027-03-20,true,Rabat,3.89,4.8,MAD,false,explicit,,false,,email,03_requests/emails/CMD098.eml
+CMD099,BATCH-20270307,2027-03-07T08:00:00+00:00,C047,BOX030,Shelf case Eco,6000,2027-03-18,true,Kenitra,7.14,,MAD,,explicit,,true,transport_included,pdf,03_requests/purchase_orders/CMD099.pdf
+CMD100,BATCH-20270307,2027-03-07T08:00:00+00:00,C008,BOX005,Same as previous order,6500,2027-03-16,true,Meknes,4.59,3.89,MAD,false,previous_order,H00800,false,,json,03_requests/json/CMD100.json

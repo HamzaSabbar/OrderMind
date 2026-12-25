@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD080",
+  "customer_id": "C005",
+  "product_id": "BOX005",
+  "product_description": "Cosmetic mailer Classic",
+  "quantity": 15500,
+  "delivery_city": "Agadir",
+  "delivery_deadline": "2027-03-21",
+  "deadline_inclusive": false,
+  "max_unit_price": 3.72,
+  "currency": "MAD",
+  "transport_included": false
+}

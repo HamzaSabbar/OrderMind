@@ -1,0 +1,32 @@
+#results {width:min(950px,96vw); max-height:92dvh; padding:0; background:var(--base); overscroll-behavior:contain}
+#results>.row {position:sticky; top:0; padding:12px 22px; background:white; border-bottom:1px solid var(--line); z-index:2; margin:0}
+#report {padding:18px; overflow-wrap:anywhere}
+#report section {padding:20px; background:white; border-radius:12px; border:1px solid var(--line); margin-bottom:14px}
+#report h3 {margin:0 0 12px; font-size:17px}
+#report h4 {margin:16px 0 6px}
+#report ul {margin:4px 0; padding-left:22px; color:#495973}
+#report dl {grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; margin:14px 0}
+#report details {border-top:1px solid var(--line); padding-top:10px}
+#report summary {cursor:pointer; font-weight:600; color:var(--blue)}
+.scroll-table {overflow:auto; margin:14px 0}
+#report :is(td,th) {height:38px; padding:5px 10px}
+#report td:last-child,#report th:last-child {text-align:right}
+.offers {display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px}
+.offers button {border-radius:8px; min-height:44px; padding:0 16px; background:white; border:1px solid var(--line)}
+.offers button[aria-pressed=true] {color:white; background:var(--blue)}
+.offers button:hover {box-shadow:0 0 0 2px #aac2ff}
+.gantt {padding:12px; border-radius:8px; background:var(--base); font-size:12px}
+.axis-row,.machine>div:first-child {display:flex; justify-content:space-between; gap:8px}
+.machine {margin-top:12px}
+.machine small {font-size:12px}
+.track {height:16px; border-radius:4px; position:relative; background:#e4eaf5; margin-top:4px}
+.track span {position:absolute; height:100%; min-width:1px; border-radius:3px; background:var(--blue)}
+.track .overtime {background:#d88512}
+[data-recheck],#details {margin:14px 0 0; width:100%}
+@media(max-width:680px){
+  #report {padding:9px}
+  #report section {padding:14px}
+  #report dl {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #results>.row {padding:8px 14px}
+  .axis-row {font-size:11px}
+}

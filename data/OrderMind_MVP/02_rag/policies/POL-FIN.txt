@@ -1,0 +1,16 @@
+Contribution margin and cost policy
+Cannelure Ouest   |   Synthetic internal policy
+Document ID POL-FIN   |   Type policy   |   Version 1.0
+Effective 2027-01-01   |   Applies to all accounts unless a signed contract is stricter.
+
+1.0   Sales basis
+Use the proposed unit price times the fulfilled quantity for a quote scenario. The buyer ceiling is a constraint, never booked revenue. Compare prices on the same freight basis. All amounts are in MAD excluding tax.
+
+2.0   Cost allocation
+Charge finished goods at the bin unit cost. Cost only the uncovered portion through materials, setup, run time and labor. Use actual bin costs, purchase order prices or supplier quotes for the quantities drawn from each source. Charge inbound freight once per supplier shipment.
+
+3.0   Freight and labor
+Machine rates exclude labor. Apply the regular crew rate during normal time and the full overtime rate during overtime. Include setup. Deduct delivery costs on freight-inclusive sales. For separately billed transport exclude the equal freight revenue and cost from contribution. Deduct applicable late charges once.
+
+4.0   Approval threshold
+Contribution equals sales less attributable variable costs. Divide by sales to obtain the ratio, leaving it undefined at zero sales. A ratio below 15% requires a revised offer or finance director approval. No exception is pre-approved.

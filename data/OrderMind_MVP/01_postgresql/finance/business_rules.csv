@@ -1,0 +1,7 @@
+rule_id,value,unit,effective_date,source_document
+minimum_contribution_margin,0.15,ratio,2027-01-01,POL-FIN
+safety_stock_rate,0.1,ratio,2027-01-01,POL-PRD
+maximum_overtime,2,hours_per_machine_day,2027-01-01,POL-PRD
+maximum_discount,0.1,ratio,2027-01-01,POL-COM
+production_loss_rate,0.02,ratio,2027-01-01,POL-PRD
+maximum_postponement,3,calendar_days,2027-01-01,POL-LOG

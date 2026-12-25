@@ -1,0 +1,259 @@
+product_id,operation_sequence,operation,machine_id,production_rate
+BOX001,1,Printing,M01,5000
+BOX002,1,Printing,M01,5400
+BOX003,1,Printing,M01,4500
+BOX004,1,Printing,M01,4000
+BOX005,1,Printing,M01,5800
+BOX006,1,Printing,M01,5600
+BOX009,1,Printing,M01,4200
+BOX010,1,Printing,M01,4700
+BOX011,1,Printing,M01,5000
+BOX012,1,Printing,M01,5400
+BOX013,1,Printing,M01,4500
+BOX014,1,Printing,M01,4000
+BOX015,1,Printing,M01,5800
+BOX016,1,Printing,M01,5600
+BOX019,1,Printing,M01,4200
+BOX020,1,Printing,M01,4700
+BOX021,1,Printing,M01,5000
+BOX022,1,Printing,M01,5400
+BOX023,1,Printing,M01,4500
+BOX024,1,Printing,M01,4000
+BOX025,1,Printing,M01,5800
+BOX026,1,Printing,M01,5600
+BOX029,1,Printing,M01,4200
+BOX030,1,Printing,M01,4700
+BOX001,2,Cutting,M02,4000
+BOX002,2,Cutting,M02,4300
+BOX003,2,Cutting,M02,3600
+BOX004,2,Cutting,M02,3200
+BOX005,2,Cutting,M02,4600
+BOX006,2,Cutting,M02,4500
+BOX009,2,Cutting,M02,3400
+BOX010,2,Cutting,M02,3800
+BOX011,2,Cutting,M02,4000
+BOX012,2,Cutting,M02,4300
+BOX013,2,Cutting,M02,3600
+BOX014,2,Cutting,M02,3200
+BOX015,2,Cutting,M02,4600
+BOX016,2,Cutting,M02,4500
+BOX019,2,Cutting,M02,3400
+BOX020,2,Cutting,M02,3800
+BOX021,2,Cutting,M02,4000
+BOX022,2,Cutting,M02,4300
+BOX023,2,Cutting,M02,3600
+BOX024,2,Cutting,M02,3200
+BOX025,2,Cutting,M02,4600
+BOX026,2,Cutting,M02,4500
+BOX029,2,Cutting,M02,3400
+BOX030,2,Cutting,M02,3800
+BOX001,3,Folding and gluing,M03,8000
+BOX002,3,Folding and gluing,M03,8600
+BOX003,3,Folding and gluing,M03,7200
+BOX004,3,Folding and gluing,M03,6400
+BOX005,3,Folding and gluing,M03,9300
+BOX006,3,Folding and gluing,M03,9000
+BOX009,3,Folding and gluing,M03,6800
+BOX010,3,Folding and gluing,M03,7500
+BOX011,3,Folding and gluing,M03,8000
+BOX012,3,Folding and gluing,M03,8600
+BOX013,3,Folding and gluing,M03,7200
+BOX014,3,Folding and gluing,M03,6400
+BOX015,3,Folding and gluing,M03,9300
+BOX016,3,Folding and gluing,M03,9000
+BOX019,3,Folding and gluing,M03,6800
+BOX020,3,Folding and gluing,M03,7500
+BOX021,3,Folding and gluing,M03,8000
+BOX022,3,Folding and gluing,M03,8600
+BOX023,3,Folding and gluing,M03,7200
+BOX024,3,Folding and gluing,M03,6400
+BOX025,3,Folding and gluing,M03,9300
+BOX026,3,Folding and gluing,M03,9000
+BOX029,3,Folding and gluing,M03,6800
+BOX030,3,Folding and gluing,M03,7500
+BOX001,1,Printing,M04,5600
+BOX002,1,Printing,M04,6000
+BOX003,1,Printing,M04,5000
+BOX004,1,Printing,M04,4500
+BOX005,1,Printing,M04,6500
+BOX006,1,Printing,M04,6300
+BOX007,1,Printing,M04,4000
+BOX008,1,Printing,M04,3700
+BOX009,1,Printing,M04,4800
+BOX010,1,Printing,M04,5300
+BOX011,1,Printing,M04,5600
+BOX012,1,Printing,M04,6000
+BOX013,1,Printing,M04,5000
+BOX014,1,Printing,M04,4500
+BOX015,1,Printing,M04,6500
+BOX016,1,Printing,M04,6300
+BOX017,1,Printing,M04,4000
+BOX018,1,Printing,M04,3700
+BOX019,1,Printing,M04,4800
+BOX020,1,Printing,M04,5300
+BOX021,1,Printing,M04,5600
+BOX022,1,Printing,M04,6000
+BOX023,1,Printing,M04,5000
+BOX024,1,Printing,M04,4500
+BOX025,1,Printing,M04,6500
+BOX026,1,Printing,M04,6300
+BOX027,1,Printing,M04,4000
+BOX028,1,Printing,M04,3700
+BOX029,1,Printing,M04,4800
+BOX030,1,Printing,M04,5300
+BOX001,2,Cutting,M05,4600
+BOX002,2,Cutting,M05,5000
+BOX003,2,Cutting,M05,4100
+BOX004,2,Cutting,M05,3700
+BOX005,2,Cutting,M05,5300
+BOX006,2,Cutting,M05,5200
+BOX007,2,Cutting,M05,3300
+BOX008,2,Cutting,M05,3000
+BOX009,2,Cutting,M05,3900
+BOX010,2,Cutting,M05,4300
+BOX011,2,Cutting,M05,4600
+BOX012,2,Cutting,M05,5000
+BOX013,2,Cutting,M05,4100
+BOX014,2,Cutting,M05,3700
+BOX015,2,Cutting,M05,5300
+BOX016,2,Cutting,M05,5200
+BOX017,2,Cutting,M05,3300
+BOX018,2,Cutting,M05,3000
+BOX019,2,Cutting,M05,3900
+BOX020,2,Cutting,M05,4300
+BOX021,2,Cutting,M05,4600
+BOX022,2,Cutting,M05,5000
+BOX023,2,Cutting,M05,4100
+BOX024,2,Cutting,M05,3700
+BOX025,2,Cutting,M05,5300
+BOX026,2,Cutting,M05,5200
+BOX027,2,Cutting,M05,3300
+BOX028,2,Cutting,M05,3000
+BOX029,2,Cutting,M05,3900
+BOX030,2,Cutting,M05,4300
+BOX001,3,Folding and gluing,M06,7100
+BOX002,3,Folding and gluing,M06,7700
+BOX003,3,Folding and gluing,M06,6400
+BOX004,3,Folding and gluing,M06,5700
+BOX005,3,Folding and gluing,M06,8200
+BOX006,3,Folding and gluing,M06,8000
+BOX007,3,Folding and gluing,M06,5100
+BOX008,3,Folding and gluing,M06,4700
+BOX009,3,Folding and gluing,M06,6000
+BOX010,3,Folding and gluing,M06,6700
+BOX011,3,Folding and gluing,M06,7100
+BOX012,3,Folding and gluing,M06,7700
+BOX013,3,Folding and gluing,M06,6400
+BOX014,3,Folding and gluing,M06,5700
+BOX015,3,Folding and gluing,M06,8200
+BOX016,3,Folding and gluing,M06,8000
+BOX017,3,Folding and gluing,M06,5100
+BOX018,3,Folding and gluing,M06,4700
+BOX019,3,Folding and gluing,M06,6000
+BOX020,3,Folding and gluing,M06,6700
+BOX021,3,Folding and gluing,M06,7100
+BOX022,3,Folding and gluing,M06,7700
+BOX023,3,Folding and gluing,M06,6400
+BOX024,3,Folding and gluing,M06,5700
+BOX025,3,Folding and gluing,M06,8200
+BOX026,3,Folding and gluing,M06,8000
+BOX027,3,Folding and gluing,M06,5100
+BOX028,3,Folding and gluing,M06,4700
+BOX029,3,Folding and gluing,M06,6000
+BOX030,3,Folding and gluing,M06,6700
+BOX001,1,Printing,M07,4400
+BOX002,1,Printing,M07,4800
+BOX003,1,Printing,M07,4000
+BOX004,1,Printing,M07,3500
+BOX007,1,Printing,M07,3200
+BOX008,1,Printing,M07,2900
+BOX009,1,Printing,M07,3700
+BOX010,1,Printing,M07,4100
+BOX011,1,Printing,M07,4400
+BOX012,1,Printing,M07,4800
+BOX013,1,Printing,M07,4000
+BOX014,1,Printing,M07,3500
+BOX017,1,Printing,M07,3200
+BOX018,1,Printing,M07,2900
+BOX019,1,Printing,M07,3700
+BOX020,1,Printing,M07,4100
+BOX021,1,Printing,M07,4400
+BOX022,1,Printing,M07,4800
+BOX023,1,Printing,M07,4000
+BOX024,1,Printing,M07,3500
+BOX027,1,Printing,M07,3200
+BOX028,1,Printing,M07,2900
+BOX029,1,Printing,M07,3700
+BOX030,1,Printing,M07,4100
+BOX001,2,Cutting,M08,5100
+BOX002,2,Cutting,M08,5500
+BOX003,2,Cutting,M08,4600
+BOX004,2,Cutting,M08,4100
+BOX007,2,Cutting,M08,3700
+BOX008,2,Cutting,M08,3400
+BOX009,2,Cutting,M08,4300
+BOX010,2,Cutting,M08,4800
+BOX011,2,Cutting,M08,5100
+BOX012,2,Cutting,M08,5500
+BOX013,2,Cutting,M08,4600
+BOX014,2,Cutting,M08,4100
+BOX017,2,Cutting,M08,3700
+BOX018,2,Cutting,M08,3400
+BOX019,2,Cutting,M08,4300
+BOX020,2,Cutting,M08,4800
+BOX021,2,Cutting,M08,5100
+BOX022,2,Cutting,M08,5500
+BOX023,2,Cutting,M08,4600
+BOX024,2,Cutting,M08,4100
+BOX027,2,Cutting,M08,3700
+BOX028,2,Cutting,M08,3400
+BOX029,2,Cutting,M08,4300
+BOX030,2,Cutting,M08,4800
+BOX001,3,Folding and gluing,M09,6500
+BOX002,3,Folding and gluing,M09,7000
+BOX003,3,Folding and gluing,M09,5800
+BOX004,3,Folding and gluing,M09,5200
+BOX005,3,Folding and gluing,M09,7500
+BOX006,3,Folding and gluing,M09,7300
+BOX009,3,Folding and gluing,M09,5500
+BOX010,3,Folding and gluing,M09,6100
+BOX011,3,Folding and gluing,M09,6500
+BOX012,3,Folding and gluing,M09,7000
+BOX013,3,Folding and gluing,M09,5800
+BOX014,3,Folding and gluing,M09,5200
+BOX015,3,Folding and gluing,M09,7500
+BOX016,3,Folding and gluing,M09,7300
+BOX019,3,Folding and gluing,M09,5500
+BOX020,3,Folding and gluing,M09,6100
+BOX021,3,Folding and gluing,M09,6500
+BOX022,3,Folding and gluing,M09,7000
+BOX023,3,Folding and gluing,M09,5800
+BOX024,3,Folding and gluing,M09,5200
+BOX025,3,Folding and gluing,M09,7500
+BOX026,3,Folding and gluing,M09,7300
+BOX029,3,Folding and gluing,M09,5500
+BOX030,3,Folding and gluing,M09,6100
+BOX001,3,Folding and gluing,M10,7800
+BOX002,3,Folding and gluing,M10,8400
+BOX003,3,Folding and gluing,M10,7000
+BOX004,3,Folding and gluing,M10,6200
+BOX007,3,Folding and gluing,M10,5600
+BOX008,3,Folding and gluing,M10,5100
+BOX009,3,Folding and gluing,M10,6600
+BOX010,3,Folding and gluing,M10,7300
+BOX011,3,Folding and gluing,M10,7800
+BOX012,3,Folding and gluing,M10,8400
+BOX013,3,Folding and gluing,M10,7000
+BOX014,3,Folding and gluing,M10,6200
+BOX017,3,Folding and gluing,M10,5600
+BOX018,3,Folding and gluing,M10,5100
+BOX019,3,Folding and gluing,M10,6600
+BOX020,3,Folding and gluing,M10,7300
+BOX021,3,Folding and gluing,M10,7800
+BOX022,3,Folding and gluing,M10,8400
+BOX023,3,Folding and gluing,M10,7000
+BOX024,3,Folding and gluing,M10,6200
+BOX027,3,Folding and gluing,M10,5600
+BOX028,3,Folding and gluing,M10,5100
+BOX029,3,Folding and gluing,M10,6600
+BOX030,3,Folding and gluing,M10,7300

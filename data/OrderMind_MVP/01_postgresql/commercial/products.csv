@@ -1,0 +1,31 @@
+product_id,name,length_mm,width_mm,height_mm,cardboard_type,printing_specifications,boxes_per_pallet,standard_unit_price
+BOX001,Produce case Classic,320,220,180,B flute,Black ink / two side panels / plate BOX001,500,6.95
+BOX002,Retail carton Classic,290,200,150,B flute,Navy ink / two side panels / plate BOX002,620,6.0
+BOX003,Dispatch case Classic,400,280,230,C flute,Green ink / two side panels / plate BOX003,380,8.96
+BOX004,Beverage case Classic,480,325,290,C flute,Red ink / two side panels / plate BOX004,310,10.39
+BOX005,Cosmetic mailer Classic,225,155,100,E flute,Brown ink / two side panels / plate BOX005,1100,4.09
+BOX006,Gift shipper Classic,260,180,120,E flute,Black ink / two side panels / plate BOX006,900,4.88
+BOX007,Parts crate Classic,575,390,350,BC flute,Navy ink / two side panels / plate BOX007,220,15.55
+BOX008,Export case Classic,625,430,390,BC flute,Green ink / two side panels / plate BOX008,175,18.81
+BOX009,Appliance case Classic,420,290,240,EB flute,Red ink / two side panels / plate BOX009,350,11.25
+BOX010,Shelf case Classic,355,240,190,B flute,Brown ink / two side panels / plate BOX010,460,8.4
+BOX011,Produce case Select,310,220,185,B flute,Green ink / four panels / plate BOX011,500,7.28
+BOX012,Retail carton Select,280,200,155,B flute,Red ink / four panels / plate BOX012,620,6.25
+BOX013,Dispatch case Select,390,280,235,C flute,Brown ink / four panels / plate BOX013,380,9.27
+BOX014,Beverage case Select,470,325,295,C flute,Black ink / four panels / plate BOX014,310,10.73
+BOX015,Cosmetic mailer Select,215,155,105,E flute,Navy ink / four panels / plate BOX015,1100,4.34
+BOX016,Gift shipper Select,250,180,125,E flute,Green ink / four panels / plate BOX016,900,5.15
+BOX017,Parts crate Select,565,390,355,BC flute,Red ink / four panels / plate BOX017,220,16.11
+BOX018,Export case Select,615,430,395,BC flute,Brown ink / four panels / plate BOX018,175,19.44
+BOX019,Appliance case Select,410,290,245,EB flute,Black ink / four panels / plate BOX019,350,11.61
+BOX020,Shelf case Select,345,240,195,B flute,Navy ink / four panels / plate BOX020,460,8.81
+BOX021,Produce case Eco,300,220,190,B flute,Brown ink / single end panel / plate BOX021,500,7.52
+BOX022,Retail carton Eco,270,200,160,B flute,Black ink / single end panel / plate BOX022,620,6.44
+BOX023,Dispatch case Eco,380,280,240,C flute,Navy ink / single end panel / plate BOX023,380,9.71
+BOX024,Beverage case Eco,460,325,300,C flute,Green ink / single end panel / plate BOX024,310,11.19
+BOX025,Cosmetic mailer Eco,205,155,110,E flute,Red ink / single end panel / plate BOX025,1100,4.54
+BOX026,Gift shipper Eco,240,180,130,E flute,Brown ink / single end panel / plate BOX026,900,5.32
+BOX027,Parts crate Eco,555,390,360,BC flute,Black ink / single end panel / plate BOX027,220,16.6
+BOX028,Export case Eco,605,430,400,BC flute,Navy ink / single end panel / plate BOX028,175,20.21
+BOX029,Appliance case Eco,400,290,250,EB flute,Green ink / single end panel / plate BOX029,350,12.11
+BOX030,Shelf case Eco,335,240,200,B flute,Red ink / single end panel / plate BOX030,460,9.15

@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD077",
+  "customer_id": "C039",
+  "product_id": "BOX027",
+  "product_description": "Parts crate Eco",
+  "quantity": 9500,
+  "delivery_city": "Fez",
+  "delivery_deadline": "2027-03-12",
+  "deadline_inclusive": true,
+  "max_unit_price": 17.84,
+  "currency": "MAD",
+  "transport_included": null
+}

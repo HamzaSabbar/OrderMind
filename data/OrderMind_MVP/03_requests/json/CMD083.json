@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD083",
+  "customer_id": "C045",
+  "product_id": null,
+  "product_description": "Our usual export packaging",
+  "quantity": 34500,
+  "delivery_city": "Tangier",
+  "delivery_deadline": "2027-03-17",
+  "deadline_inclusive": true,
+  "max_unit_price": 8.2,
+  "currency": "MAD",
+  "transport_included": true
+}

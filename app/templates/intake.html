@@ -1,0 +1,122 @@
+<script id="saved" type="application/json">{{ initial|tojson }}</script>
+<form id="intake" novalidate autocomplete="off" data-date="{{ snapshot.date() }}" data-cutoff="{{ cutoff }}">
+  <fieldset id="inputs" disabled>
+    <section class="card">
+      <h2><span>1</span> Buyer</h2>
+      <div class="fields">
+        <label>Buyer type<select id="kind">
+          <option value="existing">Registered customer</option>
+          <option value="saved">Saved prospect</option>
+          <option value="new">New prospect</option>
+        </select></label>
+        <label id="account-field">Customer<select id="account"><option value="">Select a customer</option></select></label>
+        <label id="prospect-field" hidden>Prospect<select id="prospect"><option value="">Select a prospect</option></select></label>
+        <div class="fields wide" id="new-buyer" hidden>
+          <label>Company name<input id="company_name"></label>
+          <label>Contact name<input id="contact_name"></label>
+          <label>Email<input id="email" type="email"></label>
+          <label>Phone<input id="phone" type="tel"></label>
+        </div>
+      </div>
+      <p id="buyer-info" class="hint"></p>
+    </section>
+    <section class="card">
+      <h2><span>2</span> Product &amp; quantity</h2>
+      <div class="fields">
+        <label>Design source<select id="resolution">
+          <option value="EXPLICIT">Catalog product</option>
+          <option value="HISTORY">Delivered design</option>
+          <option value="PREVIOUS_ORDER">Latest delivered order</option>
+          <option value="CUSTOM">New or unverified design</option>
+          <option value="UNRESOLVED">Product unknown</option>
+        </select></label>
+        <label>Quantity in boxes<input id="quantity" type="number" min="1" max="2147483647" step="1" placeholder="e.g. 3000"></label>
+        <label id="sku-field" class="wide">Catalog SKU<select id="product_id"><option value="">Select a product</option></select></label>
+        <label id="history-field" class="wide" hidden>Delivered order<select id="history_id"></select></label>
+        <label id="description-field" class="wide" hidden>Design notes<textarea id="description" rows="3" placeholder="Dimensions, board, printing or reference"></textarea></label>
+      </div>
+      <p class="hint" id="product-info"></p>
+    </section>
+    <section class="card">
+      <h2><span>3</span> Delivery &amp; receiving</h2>
+      <div class="fields">
+        <label>Deadline type<select id="deadline_type">
+          <option value="">Select a deadline type</option>
+          <option value="BY">By · includes this date</option>
+          <option value="BEFORE">Before · excludes this date</option>
+        </select></label>
+        <label>Requested date<input type="date" id="deadline"></label>
+        <p class="wide" id="date-info"></p>
+        <label class="wide">Receiving site<select id="site"></select></label>
+        <p id="site-info" class="wide"></p>
+        <button type="button" class="secondary wide" id="copy-site" hidden>Edit a copy for this order</button>
+        <div id="new-site" class="fields wide" hidden>
+          <label>Destination city<input id="destination" placeholder="e.g. Agadir"></label>
+          <label>Street address<input id="address"></label>
+          <fieldset class="wide choices">
+            <legend>Receiving days</legend>
+            {% for day in ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'] %}
+            <label><input name="day" type="checkbox" value="{{ loop.index }}">{{ day }}</label>
+            {% endfor %}
+          </fieldset>
+          <label>Opens at (UTC)<input type="time" id="opens_at" step="1"></label>
+          <label>Closes at (UTC)<input type="time" id="closes_at" step="1"></label>
+          <label>Unloading minutes<input id="unloading_minutes" type="number" min="1" max="1439"></label>
+          <label>Maximum pallets per drop<input id="max_pallets_per_drop" type="number" min="1"></label>
+          <label>Appointment required<select id="appointment_required">
+            <option value="">Unknown</option><option value="yes">Yes</option><option value="no">No</option>
+          </select></label>
+          <label id="notice-field" hidden>Advance notice in hours<input id="notice_hours" type="number" min="0"></label>
+          <label>Vehicle restrictions<select id="access">
+            <option value="">Unknown</option><option value="none">None confirmed</option><option value="rules">Restrictions apply</option>
+          </select></label>
+          <fieldset class="wide choices" id="rules" hidden>
+            <legend>Access rules</legend>
+            {% for rule in restrictions %}<label><input type="checkbox" name="rule" value="{{ rule }}">{{ rule }}</label>{% endfor %}
+            <label class="wide">Other restrictions (one per line)<textarea id="other" rows="2"></textarea></label>
+          </fieldset>
+          <label class="wide check"><input type="checkbox" id="remember">Save as a reusable site for this buyer</label>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <h2><span>4</span> Pricing</h2>
+      <div class="fields">
+        <label>Delivery charges<select id="shipping_included">
+          <option value="">Unknown</option><option value="no">Billed separately</option><option value="yes">Included in selling price</option>
+        </select></label>
+        <label>Budget per box (MAD)<input id="max_unit_price" type="number" min="0.01" step="0.01" placeholder="Unknown"></label>
+        <label>Pricing mode<select id="pricing_mode">
+          <option value="AUTOMATIC">Automatic</option><option value="MANUAL">Manual override</option>
+        </select></label>
+        <label id="override" hidden>Selling price per box (MAD)<input type="number" id="proposed_unit_price" min="0.01" step="0.01"></label>
+      </div>
+      <p class="hint" id="price-info"></p>
+    </section>
+  </fieldset>
+  <div class="rail">
+    <section class="card summary">
+      <div class="row"><h2>Order summary</h2><span id="revision"></span></div>
+      <dl id="summary"></dl>
+      <p id="guidance"></p>
+      <div class="actions">
+        <button type="submit" class="primary" value="evaluate" disabled>Save and evaluate {{ icon("arrow") }}</button>
+        <button type="submit" class="secondary" value="preview" disabled>Preview</button>
+        <button type="submit" class="secondary" value="save" disabled>Save draft</button>
+      </div>
+      <p id="message" role="status" tabindex="-1">Loading order details…</p>
+      <p id="problem" role="alert" tabindex="-1"></p>
+      <a class="link" id="reload" hidden href="">Reload form</a>
+      <p class="fine">Preview saves nothing. Save and evaluate adds an independent result to history. All prices exclude tax.</p>
+    </section>
+    <section class="card outcome" id="outcome" tabindex="-1" hidden>
+      <h2 id="result-title"></h2>
+      <div id="decision"></div>
+      <p id="reason"></p>
+      <dl id="evidence"></dl>
+      <ul id="questions"></ul>
+      <button class="secondary" type="button" id="details">View full evaluation {{ icon("arrow") }}</button>
+      <a class="link" href="/evaluations" id="history-link">View evaluations {{ icon("arrow") }}</a>
+    </section>
+  </div>
+</form>

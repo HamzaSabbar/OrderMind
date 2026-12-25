@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD063",
+  "customer_id": "C017",
+  "product_id": "BOX015",
+  "product_description": "Cosmetic mailer Select",
+  "quantity": 25000,
+  "delivery_city": "Agadir",
+  "delivery_deadline": "2027-03-13",
+  "deadline_inclusive": true,
+  "max_unit_price": 4.91,
+  "currency": "MAD",
+  "transport_included": true
+}

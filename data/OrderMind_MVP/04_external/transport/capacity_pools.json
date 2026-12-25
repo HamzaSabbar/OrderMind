@@ -1,0 +1,1192 @@
+[
+  {
+    "capacity_id": "TR001-2027-03-08",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-08",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-08",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-08",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-08",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-08",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-08",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-08",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-08",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-08",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-08",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-09",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-09",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-09",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-09",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-09",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-09",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-09",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-09",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-09",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-09",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-09",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-10",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-10",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-10",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-10",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-10",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-10",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-10",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-10",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-10",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-10",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-10",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-11",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-11",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-11",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-11",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-11",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-11",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-11",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-11",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-11",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-11",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-11",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-12",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-12",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-12",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-12",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-12",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-12",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-12",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-12",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-12",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-12",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-12",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-13",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-13",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-13",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-13",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-13",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-13",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-13",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-13",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-13",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-13",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-13",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-14",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-14",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-14",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-14",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-14",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-14",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-14",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-14",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-14",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-14",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-14",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-15",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-15",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-15",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-15",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-15",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-15",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-15",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-15",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-15",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-15",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-15",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-16",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-16",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-16",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-16",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-16",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-16",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-16",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-16",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-16",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-16",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-16",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-17",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-17",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-17",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-17",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-17",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-17",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-17",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-17",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-17",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-17",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-17",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-18",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-18",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-18",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-18",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-18",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-18",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-18",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-18",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-18",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-18",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-18",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-19",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-19",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-19",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-19",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-19",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-19",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-19",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-19",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-19",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-19",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-19",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-20",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-20",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-20",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-20",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-20",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-20",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-20",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-20",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-20",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-20",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-20",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-21",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-21",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-21",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-21",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-21",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-21",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-21",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-21",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-21",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-21",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-21",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-22",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-22",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-22",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-22",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-22",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-22",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-22",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-22",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-22",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-22",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-22",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-23",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-23",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-23",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-23",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-23",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 30,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-23",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 22,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-23",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-23",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-23",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 120,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-23",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-23",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR001-2027-03-24",
+    "carrier_id": "TR001",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR002-2027-03-24",
+    "carrier_id": "TR002",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 88,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR003-2027-03-24",
+    "carrier_id": "TR003",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR004-2027-03-24",
+    "carrier_id": "TR004",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 44,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR005-2027-03-24",
+    "carrier_id": "TR005",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 100,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR006-2027-03-24",
+    "carrier_id": "TR006",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 0,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR007-2027-03-24",
+    "carrier_id": "TR007",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR008-2027-03-24",
+    "carrier_id": "TR008",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 55,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR009-2027-03-24",
+    "carrier_id": "TR009",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 66,
+    "unit": "pallet"
+  },
+  {
+    "capacity_id": "TR010-2027-03-24",
+    "carrier_id": "TR010",
+    "pickup_date": "2027-03-24",
+    "available_capacity": 30,
+    "unit": "pallet"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD053",
+  "customer_id": "C020",
+  "product_id": "BOX018",
+  "product_description": "Export case Select",
+  "quantity": 6500,
+  "delivery_city": "Meknes",
+  "delivery_deadline": "2027-03-14",
+  "deadline_inclusive": true,
+  "max_unit_price": 22.89,
+  "currency": "MAD",
+  "transport_included": false
+}

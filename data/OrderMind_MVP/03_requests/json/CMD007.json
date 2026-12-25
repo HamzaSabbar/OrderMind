@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD007",
+  "customer_id": "C007",
+  "product_id": "BOX005",
+  "product_description": "Cosmetic mailer Classic",
+  "quantity": 3000,
+  "delivery_city": "Fez",
+  "delivery_deadline": "2027-03-19",
+  "deadline_inclusive": true,
+  "max_unit_price": 4.35,
+  "currency": "MAD",
+  "transport_included": false
+}

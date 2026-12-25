@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD003",
+  "customer_id": "C040",
+  "product_id": "BOX007",
+  "product_description": "Parts crate Classic",
+  "quantity": 14000,
+  "delivery_city": "Meknes",
+  "delivery_deadline": "2027-03-16",
+  "deadline_inclusive": true,
+  "max_unit_price": 17.22,
+  "currency": "MAD",
+  "transport_included": true
+}

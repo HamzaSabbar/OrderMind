@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD057",
+  "customer_id": "C016",
+  "product_id": null,
+  "product_description": "Same as previous order",
+  "quantity": 57500,
+  "delivery_city": "Marrakesh",
+  "delivery_deadline": "2027-03-11",
+  "deadline_inclusive": true,
+  "max_unit_price": 12.68,
+  "currency": "MAD",
+  "transport_included": true
+}

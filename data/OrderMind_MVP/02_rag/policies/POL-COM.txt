@@ -1,0 +1,16 @@
+Commercial terms and quotations
+Cannelure Ouest   |   Synthetic internal policy
+Document ID POL-COM   |   Type policy   |   Version 1.0
+Effective 2027-01-01   |   Applies to all accounts unless a signed contract is stricter.
+
+1.0   Priority and allocation
+A validated contract takes precedence over the customer master. Use P1 first, then P2, then P3 when alternatives deliver equivalent value. No new request can displace a confirmed order. Retain the source clause when granting an exception.
+
+2.0   Price authority
+The current negotiated amount is the starting factory price. A lower factory price must stay within 10% of the standard unit price. A deeper reduction requires commercial director approval. Exclude separately identified freight from this comparison.
+
+3.0   Missing information
+A request to repeat the previous design refers to the latest delivered order by order date, then history ID. Generic wording such as “usual export packaging” is not a unique reference. Ask for the SKU, missing spending limit or unclear freight terms before making a firm offer.
+
+4.0   General delivery terms
+For customers without a signed agreement, use the master priority. Splits require written buyer consent. A revised date needs the same consent and may be up to three calendar days later. No contractual late fee applies by default.

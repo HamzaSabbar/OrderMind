@@ -1,0 +1,51 @@
+site_id,customer_id,city,weekday_mask,opens_at,closes_at,unloading_minutes,appointment_required,notice_hours,max_pallets_per_drop,delivery_restrictions
+SITE001,C001,Tangier,1234567,08:00,16:00,60,true,24,120,Covered vehicles only
+SITE002,C002,Casablanca,12345,08:00,16:00,60,true,12,100,Rear unloading only
+SITE003,C003,Rabat,123456,09:00,16:00,30,false,0,32,Tail lift required
+SITE004,C004,Marrakesh,12345,08:00,15:30,90,true,12,88,Covered vehicles only
+SITE005,C005,Agadir,1234567,09:00,16:00,60,true,24,120,Covered vehicles only
+SITE006,C006,Kenitra,12345,08:00,16:00,30,false,0,88,Rear unloading only
+SITE007,C007,Fez,123456,09:00,16:00,90,true,24,32,Tail lift required
+SITE008,C008,Meknes,12345,09:00,15:30,45,true,12,120,Pallet label required
+SITE009,C009,Oujda,123456,09:00,15:30,30,false,0,88,Pallet label required
+SITE010,C010,El Jadida,1234567,09:00,16:00,45,true,12,32,Rear unloading only
+SITE011,C011,Tetouan,123456,08:00,16:00,60,true,24,120,No articulated trucks
+SITE012,C012,Settat,12345,08:00,16:00,90,false,0,32,Covered vehicles only
+SITE013,C013,Tangier,123456,09:00,15:30,45,true,24,22,Rear unloading only
+SITE014,C014,Casablanca,12345,08:00,16:00,60,true,12,100,Covered vehicles only
+SITE015,C015,Rabat,1234567,09:00,16:00,60,false,0,120,Tail lift required
+SITE016,C016,Marrakesh,12345,09:00,16:00,90,true,12,120,Covered vehicles only
+SITE017,C017,Agadir,123456,09:00,17:00,90,true,24,44,No articulated trucks
+SITE018,C018,Kenitra,12345,09:00,17:00,60,false,0,88,Covered vehicles only
+SITE019,C019,Fez,123456,09:00,16:00,90,true,24,32,Pallet label required
+SITE020,C020,Meknes,1234567,09:00,16:00,30,true,12,22,Rear unloading only
+SITE021,C021,Oujda,123456,09:00,16:00,60,false,0,22,Pallet label required
+SITE022,C022,El Jadida,12345,08:00,16:00,45,true,12,66,Rear unloading only
+SITE023,C023,Tetouan,123456,09:00,16:00,30,true,24,100,Tail lift required
+SITE024,C024,Settat,12345,09:00,16:00,45,false,0,44,No articulated trucks
+SITE025,C025,Marrakesh,1234567,09:00,16:00,30,true,24,44,Tail lift required
+SITE026,C026,El Jadida,12345,08:00,17:00,30,true,12,120,Covered vehicles only
+SITE027,C027,El Jadida,123456,08:00,15:30,90,false,0,44,No articulated trucks
+SITE028,C028,Kenitra,12345,08:00,16:00,90,true,12,44,Tail lift required
+SITE029,C029,Fez,123456,09:00,17:00,45,true,24,44,No articulated trucks
+SITE030,C030,Agadir,1234567,08:00,15:30,90,false,0,44,Rear unloading only
+SITE031,C031,Fez,123456,08:00,17:00,60,true,24,44,No articulated trucks
+SITE032,C032,Meknes,12345,09:00,17:00,30,true,12,22,No articulated trucks
+SITE033,C033,Kenitra,123456,08:00,16:00,45,false,0,88,Pallet label required
+SITE034,C034,Tetouan,12345,08:00,15:30,45,true,12,66,No articulated trucks
+SITE035,C035,Casablanca,1234567,08:00,15:30,45,true,24,100,Covered vehicles only
+SITE036,C036,Kenitra,12345,09:00,17:00,90,false,0,120,Tail lift required
+SITE037,C037,Casablanca,123456,08:00,16:00,90,true,24,66,Pallet label required
+SITE038,C038,Casablanca,12345,09:00,17:00,90,true,12,120,No articulated trucks
+SITE039,C039,Fez,123456,08:00,16:00,90,false,0,120,Pallet label required
+SITE040,C040,Meknes,1234567,08:00,17:00,45,true,12,88,Pallet label required
+SITE041,C041,Tangier,123456,09:00,16:00,90,true,24,44,Tail lift required
+SITE042,C042,El Jadida,12345,09:00,15:30,30,false,0,32,Tail lift required
+SITE043,C043,Oujda,123456,08:00,17:00,60,true,24,100,Rear unloading only
+SITE044,C044,Rabat,12345,08:00,17:00,30,true,12,88,Covered vehicles only
+SITE045,C045,Tangier,1234567,09:00,17:00,45,false,0,120,Tail lift required
+SITE046,C046,Oujda,12345,08:00,16:00,30,true,12,120,Tail lift required
+SITE047,C047,Kenitra,123456,08:00,17:00,45,true,24,22,No articulated trucks
+SITE048,C048,Oujda,12345,09:00,16:00,45,false,0,44,Tail lift required
+SITE049,C049,Casablanca,123456,08:00,15:30,60,true,24,44,No articulated trucks
+SITE050,C050,Fez,1234567,09:00,15:30,30,true,12,88,Tail lift required

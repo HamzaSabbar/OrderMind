@@ -1,0 +1,68 @@
+#intake {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(320px,32%);
+  align-items:start; gap:22px;
+}
+#intake fieldset {border:0; padding:0; margin:0; min-width:0}
+#inputs,.rail {display:grid; gap:18px; min-width:0}
+.rail {position:sticky; top:16px}
+.rail:has(#outcome:not([hidden])) {position:static}
+.heading .link {white-space:nowrap}
+#intake .card {padding:22px}
+#intake h2 {display:flex; gap:10px; align-items:center}
+#intake h2 span {
+  display:grid; place-items:center; width:28px; height:28px; border-radius:8px;
+  background:var(--cool); color:var(--blue); font-size:14px
+}
+.fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px 18px}
+h2 + .fields {margin-top:19px}
+.wide {grid-column:1 / -1}
+#intake label,#intake legend {display:grid; gap:6px; font-weight:600; font-size:13px; min-width:0}
+#intake legend {margin-bottom:7px}
+#intake :is(input,select,textarea) {width:100%; font:400 14px/1.5 "Segoe UI",sans-serif; color:var(--ink)}
+#intake textarea {border-radius:8px; padding:10px; resize:vertical; border:1px solid #cdd6e4}
+#intake :is(label.check,.choices label:not(.wide)) {display:inline-flex; align-items:center; gap:7px; margin:0 10px 3px 0; min-height:32px; cursor:pointer; font-weight:500}
+#intake input[type=checkbox] {width:17px; height:17px; min-height:0; accent-color:var(--blue); margin:0}
+#intake p,#intake li {font-size:13px; overflow-wrap:anywhere}
+#intake p:empty,#intake ul:empty {display:none}
+#intake .hint,#site-info,#date-info {padding:11px 13px; background:var(--base); border-radius:8px; color:#475872}
+#intake .hint {margin-top:14px}
+#intake .row {min-height:0; padding:0}
+#revision {font-size:12px; color:var(--muted)}
+#intake dl {display:grid; grid-template-columns:1fr; padding:0; background:transparent; margin:18px 0; gap:0}
+#intake dl div {display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid #edf0f6}
+#intake dt,#intake dd {font-size:13px}
+#intake dd {max-width:62%; text-align:right; overflow-wrap:anywhere}
+#guidance {color:#465772}
+.actions {display:grid; grid-template-columns:1fr 1fr; gap:9px; margin:18px 0 12px}
+.actions button {padding:0 8px}
+.actions .primary {grid-column:1/-1}
+#intake .fine {font-size:12px; margin-top:13px}
+#intake #problem,#intake .warning {color:#a02d37; background:#fff2f2}
+#problem,#message {padding:10px; border-radius:8px; margin:8px 0}
+#message {color:#11684d; background:#ebfaf4}
+#decision {margin:13px 0}
+#questions {padding-left:17px}
+#questions li {margin-bottom:7px}
+#intake :is(select,input,textarea)[aria-invalid=true] {border-color:#b22f42}
+#outcome {scroll-margin:20px}
+@media(max-width:1120px) {
+  #intake {grid-template-columns:minmax(0,1fr) 290px; gap:14px}
+  #intake .card {padding:17px}
+  .fields {gap:13px}
+}
+@media(max-width:975px),(max-height:700px) {
+  .rail {position:static}
+}
+@media(max-width:975px) {
+  #intake {grid-template-columns:1fr}
+  #intake :is(input,select,textarea) {font-size:16px}
+}
+@media(max-width:540px) {
+  .fields {grid-template-columns:1fr}
+  .heading h1 {padding:0}
+  .heading {gap:6px}
+  .heading .link {position:absolute; top:0; right:0}
+  .heading p {padding-right:6px}
+  #inputs,.rail {gap:13px}
+  #intake :is(label.check,.choices label:not(.wide)) {min-height:40px}
+}

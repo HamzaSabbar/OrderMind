@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD023",
+  "customer_id": "C023",
+  "product_id": "BOX001",
+  "product_description": "Produce case Classic",
+  "quantity": 30000,
+  "delivery_city": "Tetouan",
+  "delivery_deadline": "2027-03-15",
+  "deadline_inclusive": true,
+  "max_unit_price": 7.0,
+  "currency": "MAD",
+  "transport_included": true
+}

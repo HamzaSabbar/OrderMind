@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD100",
+  "customer_id": "C008",
+  "product_id": null,
+  "product_description": "Same as previous order",
+  "quantity": 6500,
+  "delivery_city": "Meknes",
+  "delivery_deadline": "2027-03-16",
+  "deadline_inclusive": true,
+  "max_unit_price": 4.59,
+  "currency": "MAD",
+  "transport_included": false
+}

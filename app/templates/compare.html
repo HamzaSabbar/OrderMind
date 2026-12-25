@@ -1,0 +1,61 @@
+<link rel="stylesheet" href="/static/compare.css">
+<script defer src="/static/compare.js"></script>
+{% macro picker(key, label) %}
+<label>{{ label }}
+<select id="{{ key }}">
+  <option value="">Choose an evaluation or order</option>
+  {% if choices %}
+  <optgroup label="Saved evaluations">
+    {% for c in choices %}
+    <option value="{{ c.id }}" data-parent="{{ c.parent or '' }}" data-draft="{{ c.draft_id }}">{{ 'Scenario' if c.parent else 'Saved' }} {{ (c.id|string)[:8] }} · {{ c.buyer or 'Unknown' }} · {{ c.product or 'Unknown SKU' }} · {{ c.quantity }} boxes · {{ c.created_at.strftime('%d %b %H:%M') }}</option>
+    {% endfor %}
+  </optgroup>
+  {% endif %}
+  <optgroup label="Opening orders · fresh evaluation">
+    {% for o in opening %}<option value="{{ o.order_id }}" data-opening="true" data-account="{{ o.customer_id }}" data-city="{{ o.destination }}" data-buyer="{{ o.customer_name }}">{{ o.order_id }} · {{ o.customer_name }} · {{ o.product_id or 'Unknown SKU' }} · {{ o.quantity }} boxes</option>{% endfor %}
+  </optgroup>
+</select></label>
+{% endmacro %}
+<div id="comparison">
+  <section class="card">
+    <div class="pair">
+      {{ picker('a','A · Baseline') }}
+      <button id="swap" type="button" class="secondary" disabled>Swap</button>
+      {{ picker('b','B · Comparison') }}
+    </div>
+    <div class="compare-tools">
+      <button type="button" class="secondary" id="branch" disabled>New scenario from A</button>
+      <a id="parent" hidden>Compare with parent</a>
+      <label><input id="changes" type="checkbox"> Differences only</label>
+    </div>
+    <p>Opening orders run a fresh check. Saved evaluations use their recorded results. Each order uses the factory independently and may rely on the same resources.</p>
+    <p id="tip">Choose a saved evaluation as A to create a scenario. Use Save and evaluate on a new order to create your first baseline.</p>
+  </section>
+  <form class="card" id="scenario" hidden>
+    <h2>New scenario</h2>
+    <p>Change one or more terms. The buyer, design and site stay fixed. Saving creates a linked evaluation and leaves the draft unchanged.</p>
+    <fieldset>
+      <label>Boxes<input id="qty" required type="number" min="1" max="2147483647"></label>
+      <label>Deadline type<select id="when"><option value="BY">By</option><option value="BEFORE">Before</option></select></label>
+      <label>Requested date<input type="date" id="date" required></label>
+      <label>Budget per box (MAD)<input type="number" min="0.01" step="0.01" id="budget" placeholder="Unknown"></label>
+      <label>Delivery charges<select id="freight"><option value="">Unknown</option><option value="yes">Included</option><option value="no">Billed separately</option></select></label>
+      <label>Pricing<select id="mode"><option value="AUTOMATIC">Automatic</option><option value="MANUAL">Manual override</option></select></label>
+      <label id="manual">Selling price per box (MAD)<input type="number" step="0.01" min="0.01" id="price"></label>
+    </fieldset>
+    <button class="primary">Evaluate and save scenario</button>
+    <button class="secondary" type="button" id="cancel">Cancel</button>
+    <p role="alert" id="failure"></p>
+  </form>
+  <p id="state" role="status"></p>
+  <section class="card" id="matrix" hidden>
+    <div class="row"><h2 id="caption"></h2><span>B minus A · MAD excluding tax</span></div>
+    <div class="report-grid" tabindex="0">
+      <table aria-label="Order comparison">
+        <thead><tr><th>Measure</th><th><button class="order-link" id="view-a">View A</button></th><th><button id="view-b" class="order-link">View B</button></th><th>Difference</th></tr></thead>
+        <tbody id="metrics"></tbody>
+      </table>
+    </div>
+    <p>Margin changes use percentage points (pp). Figures describe each original proposal. Open the full evaluation for revised offers. A dash means the value or difference is unavailable.</p>
+  </section>
+</div>

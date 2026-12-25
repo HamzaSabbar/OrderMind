@@ -1,0 +1,86 @@
+{% from 'components.html' import icon, badge, dialog, field with context %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · OrderMind</title>
+  <link rel="icon" href="/static/mark.svg">
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/app.js"></script>
+  <link rel="stylesheet" href="/static/results.css">
+  <script defer src="/static/results.js"></script>
+  {% if intake and not error %}
+  <link rel="stylesheet" href="/static/intake.css">
+  <script defer src="/static/intake.js"></script>
+  {% endif %}
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<aside id="sidebar">
+  <a href="/" class="brand"><img src="/static/mark.svg" alt="" width="32" height="34">OrderMind</a>
+  <button class="square" id="hide-menu" aria-label="Close navigation">{{ icon("close") }}</button>
+  <nav aria-label="Main">
+    {% for href, item in pages.items() %}
+      {% if href in ['/', '/customers'] %}<h3>{{ 'Workspace' if href == '/' else 'Directory' }}</h3>{% endif %}
+      <a href="{{ href }}" {% if path == href %}aria-current="page"{% endif %}>{{ icon(item[1]) }}{{ item[0] }}</a>
+    {% endfor %}
+  </nav>
+  <div class="bottom">
+    <button data-open="health">{{ icon('pulse') }}<span id="health-label">Service status</span><i id="signal"></i></button>
+    <button data-open="guide">{{ icon('help') }}Quick guide</button>
+  </div>
+</aside>
+<div id="shade"></div>
+<div class="workspace">
+  <header>
+    <button class="square" id="menu" aria-label="Toggle navigation" aria-controls="sidebar">{{ icon('panel') }}</button>
+    <span class="crumb">{{ 'Directory' if path in ['/customers','/products','/prospects'] else 'Workspace' }}{{ icon('right') }}</span>
+    <strong>{{ title }}</strong>
+    <span class="clock">{{ icon('calendar') }} <span>Simulation</span> {{ snapshot.strftime('%d %b %Y · %H:%M UTC') }}</span>
+  </header>
+  <main id="main">
+    <div class="row heading">
+      <div>
+        <h1>{{ title }}</h1>
+        <p>{{ subtitle }}{% if path == '/' and not error %} · {{ total }} independent evaluations · {{ "{:,}".format(boxes) }}&nbsp;boxes{% endif %}</p>
+      </div>
+      {% if intake %}<a class="link" href="/drafts">View drafts {{ icon("arrow") }}</a>
+      {% else %}<a class="primary" href="/intake">{{ icon("plus") }} New order</a>{% endif %}
+    </div>
+    <noscript><p>Enable JavaScript for details, service checks and draft creation.</p></noscript>
+    {% if error %}
+      <section class="card empty" role="alert"><h2>Unable to load {{ title | lower }}</h2><p>{{ error }}</p><a href="{{ path }}">Reload page</a></section>
+    {% elif intake %}
+      {% include 'intake.html' %}
+    {% elif path == '/compare' %}
+      {% include 'compare.html' %}
+    {% else %}
+      {% if path == '/' %}{% include 'charts.html' %}{% endif %}
+      {% include 'listing.html' %}
+    {% endif %}
+    <footer>{{ icon("factory") }} Factory snapshot · {{ snapshot.strftime('%d %b %Y') }} &nbsp; / &nbsp; Transport departures through {{ cutoff.strftime('%d %b %Y') }}</footer>
+  </main>
+</div>
+
+{% call dialog("guide","Using OrderMind") %}
+  <h3>Opening orders</h3>
+  <p>Choose a deadline or recommendation on the dashboard to see matching orders. Open an order to check its original terms and any proposed changes.</p>
+  <h3>Workspace</h3>
+  <p>Choose New order to start a draft. Preview checks the current inputs without saving. Save and evaluate stores the draft and a separate result. Each evaluation starts from the same factory snapshot.</p>
+  <h3>Recommendations</h3>
+  <p>Review requires a human decision. No result approves an order, reserves stock or books a delivery.</p>
+  <p>Transport departures are covered through {{ cutoff.strftime('%d %B %Y') }}. Later dates need further checks.</p>
+{% endcall %}
+{% call dialog("health","Local services") %}
+  <p id="checks" role="status">Checking services…</p>
+  <button class="secondary" id="recheck">Check again</button>
+{% endcall %}
+<dialog id="results" aria-labelledby="results-title">
+  <div class="row"><h2 id="results-title">Evaluation details</h2>
+    <button class="square" data-close aria-label="Close evaluation">{{ icon('close') }}</button>
+  </div>
+  <div id="report" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

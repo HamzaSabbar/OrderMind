@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD027",
+  "customer_id": "C027",
+  "product_id": "BOX012",
+  "product_description": "Retail carton Select",
+  "quantity": 23500,
+  "delivery_city": "El Jadida",
+  "delivery_deadline": "2027-03-12",
+  "deadline_inclusive": true,
+  "max_unit_price": 6.52,
+  "currency": "MAD",
+  "transport_included": true
+}

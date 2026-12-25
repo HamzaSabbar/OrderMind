@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD013",
+  "customer_id": "C013",
+  "product_id": null,
+  "product_description": "Same as previous order",
+  "quantity": 12500,
+  "delivery_city": "Tangier",
+  "delivery_deadline": "2027-03-15",
+  "deadline_inclusive": true,
+  "max_unit_price": 7.4,
+  "currency": "MAD",
+  "transport_included": true
+}

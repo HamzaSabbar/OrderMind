@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD070",
+  "customer_id": "C031",
+  "product_id": "BOX012",
+  "product_description": "Retail carton Select",
+  "quantity": 6500,
+  "delivery_city": "Fez",
+  "delivery_deadline": "2027-03-10",
+  "deadline_inclusive": false,
+  "max_unit_price": 7.05,
+  "currency": "MAD",
+  "transport_included": true
+}

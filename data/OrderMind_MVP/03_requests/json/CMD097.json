@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD097",
+  "customer_id": "C015",
+  "product_id": null,
+  "product_description": "Same as previous order",
+  "quantity": 10000,
+  "delivery_city": "Rabat",
+  "delivery_deadline": "2027-03-18",
+  "deadline_inclusive": true,
+  "max_unit_price": 15.51,
+  "currency": "MAD",
+  "transport_included": true
+}

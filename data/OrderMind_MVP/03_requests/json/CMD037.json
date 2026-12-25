@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD037",
+  "customer_id": "C037",
+  "product_id": "BOX010",
+  "product_description": "Shelf case Classic",
+  "quantity": 2000,
+  "delivery_city": "Casablanca",
+  "delivery_deadline": "2027-03-16",
+  "deadline_inclusive": true,
+  "max_unit_price": 8.64,
+  "currency": "MAD",
+  "transport_included": true
+}

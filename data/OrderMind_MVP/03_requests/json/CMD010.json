@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD010",
+  "customer_id": "C010",
+  "product_id": "BOX006",
+  "product_description": "Gift shipper Classic",
+  "quantity": 13000,
+  "delivery_city": "El Jadida",
+  "delivery_deadline": "2027-03-21",
+  "deadline_inclusive": false,
+  "max_unit_price": 5.19,
+  "currency": "MAD",
+  "transport_included": true
+}

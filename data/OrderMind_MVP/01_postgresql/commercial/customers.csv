@@ -1,0 +1,51 @@
+customer_id,name,city,priority_level,sector,email
+C001,Rifora Citrus,Tangier,P1,Citrus,orders@buyer001.example
+C002,Zeyna Cosmetics,Casablanca,P1,Cosmetics,orders@buyer002.example
+C003,Noryvia Textiles,Rabat,P1,Textiles,orders@buyer003.example
+C004,Atlasève Homeware,Marrakesh,P1,Homeware,orders@buyer004.example
+C005,Darovia Electronics,Agadir,P1,Electronics,orders@buyer005.example
+C006,Mervala Dairy,Kenitra,P1,Dairy,orders@buyer006.example
+C007,Saffrane E-commerce,Fez,P2,E-commerce,orders@buyer007.example
+C008,Kenzoria Confectionery,Meknes,P2,Confectionery,orders@buyer008.example
+C009,Adrisol Parts,Oujda,P2,Parts,orders@buyer009.example
+C010,Tazrime Beverages,El Jadida,P2,Beverages,orders@buyer010.example
+C011,Olivane Citrus,Tetouan,P1,Citrus,orders@buyer011.example
+C012,Safrila Cosmetics,Settat,P2,Cosmetics,orders@buyer012.example
+C013,Beldiqa Textiles,Tangier,P2,Textiles,orders@buyer013.example
+C014,Idrissa Homeware,Casablanca,P3,Homeware,orders@buyer014.example
+C015,Tamoria Electronics,Rabat,P2,Electronics,orders@buyer015.example
+C016,Calyss Dairy,Marrakesh,P3,Dairy,orders@buyer016.example
+C017,Melyan E-commerce,Agadir,P2,E-commerce,orders@buyer017.example
+C018,Oranzel Confectionery,Kenitra,P3,Confectionery,orders@buyer018.example
+C019,Afloré Parts,Fez,P2,Parts,orders@buyer019.example
+C020,Amelvia Beverages,Meknes,P3,Beverages,orders@buyer020.example
+C021,Jnania Citrus,Oujda,P2,Citrus,orders@buyer021.example
+C022,Fenova Cosmetics,El Jadida,P1,Cosmetics,orders@buyer022.example
+C023,Tissalia Textiles,Tetouan,P2,Textiles,orders@buyer023.example
+C024,Magrilo Homeware,Settat,P3,Homeware,orders@buyer024.example
+C025,Narjissea Electronics,Marrakesh,P2,Electronics,orders@buyer025.example
+C026,Tazalya Dairy,El Jadida,P3,Dairy,orders@buyer026.example
+C027,Casanore E-commerce,El Jadida,P2,E-commerce,orders@buyer027.example
+C028,Viridya Confectionery,Kenitra,P3,Confectionery,orders@buyer028.example
+C029,Lumiraq Parts,Fez,P2,Parts,orders@buyer029.example
+C030,Yassoria Beverages,Agadir,P3,Beverages,orders@buyer030.example
+C031,FirdaNova Citrus,Fez,P2,Citrus,orders@buyer031.example
+C032,Lixara Cosmetics,Meknes,P3,Cosmetics,orders@buyer032.example
+C033,Sounbela Textiles,Kenitra,P1,Textiles,orders@buyer033.example
+C034,Ziria Homeware,Tetouan,P3,Homeware,orders@buyer034.example
+C035,Almayra Electronics,Casablanca,P2,Electronics,orders@buyer035.example
+C036,Terranovaï Dairy,Kenitra,P3,Dairy,orders@buyer036.example
+C037,Oujdalia E-commerce,Casablanca,P2,E-commerce,orders@buyer037.example
+C038,Oryzaa Confectionery,Casablanca,P3,Confectionery,orders@buyer038.example
+C039,Ezmaris Parts,Fez,P2,Parts,orders@buyer039.example
+C040,Takwina Beverages,Meknes,P3,Beverages,orders@buyer040.example
+C041,Marralia Citrus,Tangier,P2,Citrus,orders@buyer041.example
+C042,Azelvia Cosmetics,El Jadida,P3,Cosmetics,orders@buyer042.example
+C043,Veralume Textiles,Oujda,P2,Textiles,orders@buyer043.example
+C044,Meknoria Homeware,Rabat,P1,Homeware,orders@buyer044.example
+C045,Silmara Electronics,Tangier,P2,Electronics,orders@buyer045.example
+C046,Berrila Dairy,Oujda,P3,Dairy,orders@buyer046.example
+C047,Aeraflo E-commerce,Kenitra,P2,E-commerce,orders@buyer047.example
+C048,Gharbéo Confectionery,Oujda,P3,Confectionery,orders@buyer048.example
+C049,Rihanova Parts,Casablanca,P2,Parts,orders@buyer049.example
+C050,Sefriya Beverages,Fez,P3,Beverages,orders@buyer050.example

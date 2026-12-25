@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD050",
+  "customer_id": "C050",
+  "product_id": "BOX017",
+  "product_description": "Parts crate Select",
+  "quantity": 9000,
+  "delivery_city": "Fez",
+  "delivery_deadline": "2027-03-17",
+  "deadline_inclusive": true,
+  "max_unit_price": 15.4,
+  "currency": "MAD",
+  "transport_included": true
+}

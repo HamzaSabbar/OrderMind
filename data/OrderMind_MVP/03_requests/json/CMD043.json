@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD043",
+  "customer_id": "C043",
+  "product_id": "BOX012",
+  "product_description": "Retail carton Select",
+  "quantity": 6000,
+  "delivery_city": "Oujda",
+  "delivery_deadline": "2027-03-18",
+  "deadline_inclusive": true,
+  "max_unit_price": 6.9,
+  "currency": "MAD",
+  "transport_included": true
+}

@@ -1,0 +1,16 @@
+Plant capacity and inventory policy
+Cannelure Ouest   |   Synthetic internal policy
+Document ID POL-PRD   |   Type policy   |   Version 1.0
+Effective 2027-01-01   |   Applies to all accounts unless a signed contract is stricter.
+
+1.0   Stock protection
+For each bin, protect 10% of the reference quantity as the stored safety stock. Subtract the stored floor and active reservations from physical stock once. Combine free units only across bins for the same item. Locked replenishment cannot be used for new work.
+
+2.0   Yield and replenishment
+Apply a single 2% loss to the uncovered finished requirement. Round required good boxes divided by 0.98 up to whole starts. Multiply this batch by each net recipe quantity. Use only confirmed and in-transit receipts, net of allocations, at the start of their expected arrival date. Supplier offers are incremental.
+
+3.0   Calendar and labor
+Each machine operates from 08:00 to 16:00. Up to two hours of overtime per machine per day are possible through 18:00 with plant manager approval. Maintenance and confirmed blocks are immutable. Preserve the setup time at both boundaries of an inserted job.
+
+4.0   Routing
+Choose one compatible machine per operation in sequence. A cold start takes 30 minutes. Otherwise use the product changeover matrix. Round each operation up to a full minute. Carry the last product across idle periods. Printed and cut orders have already drawn their inputs. Do not reserve them again.

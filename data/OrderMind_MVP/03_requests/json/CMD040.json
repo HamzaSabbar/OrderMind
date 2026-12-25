@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD040",
+  "customer_id": "C003",
+  "product_id": "BOX029",
+  "product_description": "Appliance case Eco",
+  "quantity": 5000,
+  "delivery_city": "Rabat",
+  "delivery_deadline": "2027-03-12",
+  "deadline_inclusive": true,
+  "max_unit_price": 9.1,
+  "currency": "MAD",
+  "transport_included": false
+}

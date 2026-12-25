@@ -1,0 +1,24 @@
+area,table_name,records,primary_key,description,path
+commercial,customers,50,customer_id,Customer master. P1 is the highest commercial priority.,01_postgresql/commercial/customers.csv
+commercial,receiving_sites,50,site_id,Local receiving windows. ISO weekdays from Monday 1 through Sunday 7.,01_postgresql/commercial/receiving_sites.csv
+inventory,raw_materials,20,material_id,Material master. Costs are per inventory unit in MAD.,01_postgresql/inventory/raw_materials.csv
+commercial,products,30,product_id,Finished boxes. Dimensions are internal. The standard price is ex works.,01_postgresql/commercial/products.csv
+manufacturing,bill_of_materials,120,"product_id,material_id",Net material use per started box in material units.,01_postgresql/manufacturing/bill_of_materials.csv
+commercial,customer_pricing,1500,"customer_id,product_id",Current ex-works unit terms in MAD before any incremental freight.,01_postgresql/commercial/customer_pricing.csv
+commercial,order_history,5000,history_id,"Delivered history. Price is per box excluding freight. Latest means order date, then history ID descending.",01_postgresql/commercial/order_history.csv
+finance,business_rules,6,rule_id,"Configurable rules. Ratios are decimal fractions, and time limits are per machine or order.",01_postgresql/finance/business_rules.csv
+finance,production_costs,3,operation,Crew cost per running machine hour. The overtime rate replaces the regular rate.,01_postgresql/finance/production_costs.csv
+manufacturing,machines,10,machine_id,Machine burden excluding labor. Consult the calendar for dated availability.,01_postgresql/manufacturing/machines.csv
+manufacturing,production_routing,258,"product_id,operation_sequence,machine_id",One alternative per compatible machine. Rate is started boxes per hour.,01_postgresql/manufacturing/production_routing.csv
+manufacturing,setup_times,6732,"machine_id,previous_product,next_product",Changeover in minutes. A cold start takes 30 minutes.,01_postgresql/manufacturing/setup_times.csv
+orders,confirmed_orders,200,order_id,Outstanding finished units. Only booked operations remain. Step 4 means ready to ship.,01_postgresql/orders/confirmed_orders.csv
+inventory,resource_reservations,150,reservation_id,Physical holds for existing orders at bin level. Subtract each hold once.,01_postgresql/inventory/resource_reservations.csv
+inventory,inventory,100,item_id,Two nonoverlapping bins for each stock item. Each has a 10% floor on its reference quantity.,01_postgresql/inventory/inventory.csv
+manufacturing,machine_schedule,500,slot_id,Half-open plant-local windows. Bookings include setup. Overtime windows need authorization.,01_postgresql/manufacturing/machine_schedule.csv
+partners,suppliers,15,supplier_id,Vendors linked to open purchase orders and external quotes.,01_postgresql/partners/suppliers.csv
+partners,carriers,10,carrier_id,Transporters sharing daily pickup capacities across lanes.,01_postgresql/partners/carriers.csv
+inventory,purchase_orders,80,purchase_order_id,Confirmed and in-transit quantities count net of allocations at arrival. Allocations are ring-fenced replenishment.,01_postgresql/inventory/purchase_orders.csv
+orders,pending_orders,100,order_id,Normalized requests after history lookup. Preserve nulls for unresolved terms. Budgets and supplier proposals are independent.,01_postgresql/orders/pending_orders.csv
+rag,documents,24,document_id,Canonical source documents. Index one copy per document ID and version.,01_postgresql/rag/documents.csv
+rag,document_chunks,116,chunk_id,Retrieval passages tied to the corresponding section of the original PDF or TXT.,01_postgresql/rag/document_chunks.csv
+commercial,contract_constraints,12,customer_id,Verified contract terms for 12 accounts. Other accounts follow general policies.,01_postgresql/commercial/contract_constraints.csv

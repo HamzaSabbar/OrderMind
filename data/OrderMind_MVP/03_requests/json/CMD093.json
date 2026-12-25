@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD093",
+  "customer_id": "C012",
+  "product_id": "BOX026",
+  "product_description": "Gift shipper Eco",
+  "quantity": 21000,
+  "delivery_city": "Settat",
+  "delivery_deadline": "2027-03-21",
+  "deadline_inclusive": true,
+  "max_unit_price": 6.43,
+  "currency": "MAD",
+  "transport_included": true
+}

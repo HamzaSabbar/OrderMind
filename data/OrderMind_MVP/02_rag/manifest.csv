@@ -1,0 +1,25 @@
+document_id,document_type,version,effective_date,customer_id,product_id,title,source_path
+CTR-C001,contract,1.0,2027-01-01,C001,,Rifora Citrus supply agreement,02_rag/contracts/CTR-C001.pdf
+CTR-C002,contract,1.0,2027-01-01,C002,,Zeyna Cosmetics supply agreement,02_rag/contracts/CTR-C002.pdf
+CTR-C003,contract,1.0,2027-01-01,C003,,Noryvia Textiles supply agreement,02_rag/contracts/CTR-C003.pdf
+CTR-C004,contract,1.0,2027-01-01,C004,,Atlasève Homeware supply agreement,02_rag/contracts/CTR-C004.pdf
+CTR-C005,contract,1.0,2027-01-01,C005,,Darovia Electronics supply agreement,02_rag/contracts/CTR-C005.pdf
+CTR-C006,contract,1.0,2027-01-01,C006,,Mervala Dairy supply agreement,02_rag/contracts/CTR-C006.pdf
+CTR-C007,contract,1.0,2027-01-01,C007,,Saffrane E-commerce supply agreement,02_rag/contracts/CTR-C007.pdf
+CTR-C008,contract,1.0,2027-01-01,C008,,Kenzoria Confectionery supply agreement,02_rag/contracts/CTR-C008.pdf
+CTR-C009,contract,1.0,2027-01-01,C009,,Adrisol Parts supply agreement,02_rag/contracts/CTR-C009.pdf
+CTR-C010,contract,1.0,2027-01-01,C010,,Tazrime Beverages supply agreement,02_rag/contracts/CTR-C010.pdf
+CTR-C011,contract,1.0,2027-01-01,C011,,Olivane Citrus supply agreement,02_rag/contracts/CTR-C011.pdf
+CTR-C012,contract,1.0,2027-01-01,C012,,Safrila Cosmetics supply agreement,02_rag/contracts/CTR-C012.pdf
+POL-COM,policy,1.0,2027-01-01,,,Commercial terms and quotations,02_rag/policies/POL-COM.txt
+POL-FIN,policy,1.0,2027-01-01,,,Contribution margin and cost policy,02_rag/policies/POL-FIN.txt
+POL-LOG,policy,1.0,2027-01-01,,,Transport and delivery conditions,02_rag/policies/POL-LOG.txt
+POL-PRD,policy,1.0,2027-01-01,,,Plant capacity and inventory policy,02_rag/policies/POL-PRD.txt
+SPEC-BOX001,specification,1.0,2027-01-01,,BOX001,Product specification,02_rag/specifications/SPEC-BOX001.pdf
+SPEC-BOX002,specification,1.0,2027-01-01,,BOX002,Product specification,02_rag/specifications/SPEC-BOX002.pdf
+SPEC-BOX003,specification,1.0,2027-01-01,,BOX003,Product specification,02_rag/specifications/SPEC-BOX003.pdf
+SPEC-BOX004,specification,1.0,2027-01-01,,BOX004,Product specification,02_rag/specifications/SPEC-BOX004.pdf
+SPEC-BOX005,specification,1.0,2027-01-01,,BOX005,Product specification,02_rag/specifications/SPEC-BOX005.pdf
+SPEC-BOX006,specification,1.0,2027-01-01,,BOX006,Product specification,02_rag/specifications/SPEC-BOX006.pdf
+SPEC-BOX007,specification,1.0,2027-01-01,,BOX007,Product specification,02_rag/specifications/SPEC-BOX007.pdf
+SPEC-BOX008,specification,1.0,2027-01-01,,BOX008,Product specification,02_rag/specifications/SPEC-BOX008.pdf

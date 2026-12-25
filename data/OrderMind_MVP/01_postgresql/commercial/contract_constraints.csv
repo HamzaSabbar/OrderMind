@@ -1,0 +1,13 @@
+customer_id,contractual_priority,split_delivery_allowed,split_above_units,max_delay_days,daily_penalty,currency,approval_requirements,source_document,source_clause,validation_status
+C001,P1,true,30000,2,1200,MAD,prior written approval from customer supply director,CTR-C001,1.0–5.0,validated
+C002,P1,false,,0,2850,MAD,no changes permitted,CTR-C002,1.0–5.0,validated
+C003,P1,true,15000,1,1900,MAD,prior written approval from customer purchasing manager,CTR-C003,1.0–5.0,validated
+C004,P2,true,0,3,550,MAD,prior written approval from customer supply director,CTR-C004,1.0–5.0,validated
+C005,P1,false,,0,3100,MAD,no changes permitted,CTR-C005,1.0–5.0,validated
+C006,P2,true,25000,2,1400,MAD,prior written approval from customer purchasing manager,CTR-C006,1.0–5.0,validated
+C007,P2,true,5000,3,475,MAD,prior written approval from customer supply director,CTR-C007,1.0–5.0,validated
+C008,P1,true,20000,1,2100,MAD,prior written approval from customer site manager,CTR-C008,1.0–5.0,validated
+C009,P2,false,,0,970,MAD,no changes permitted,CTR-C009,1.0–5.0,validated
+C010,P2,true,0,2,620,MAD,prior written approval from customer supply director,CTR-C010,1.0–5.0,validated
+C011,P2,true,10000,1,700,MAD,prior written approval from customer site manager,CTR-C011,1.0–5.0,validated
+C012,P3,false,,0,350,MAD,no changes permitted,CTR-C012,1.0–5.0,validated

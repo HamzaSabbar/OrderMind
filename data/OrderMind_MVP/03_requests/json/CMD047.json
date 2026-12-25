@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD047",
+  "customer_id": "C047",
+  "product_id": "BOX030",
+  "product_description": "Shelf case Eco",
+  "quantity": 6500,
+  "delivery_city": "Kenitra",
+  "delivery_deadline": "2027-03-17",
+  "deadline_inclusive": false,
+  "max_unit_price": 9.57,
+  "currency": "MAD",
+  "transport_included": true
+}

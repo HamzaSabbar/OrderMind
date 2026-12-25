@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD067",
+  "customer_id": "C048",
+  "product_id": null,
+  "product_description": "Our usual export packaging",
+  "quantity": 6000,
+  "delivery_city": "Oujda",
+  "delivery_deadline": "2027-03-15",
+  "deadline_inclusive": true,
+  "max_unit_price": 7.91,
+  "currency": "MAD",
+  "transport_included": true
+}

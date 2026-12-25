@@ -1,0 +1,11 @@
+machine_id,name,machine_type,status,hourly_cost
+M01,Flexo M01,Printing,operational,320
+M02,Die cutter M02,Cutting,operational,250
+M03,Folder M03,Folding and gluing,operational,185
+M04,Flexo M04,Printing,operational,365
+M05,Die cutter M05,Cutting,operational,220
+M06,Folder M06,Folding and gluing,operational,215
+M07,Flexo M07,Printing,operational,300
+M08,Die cutter M08,Cutting,operational,275
+M09,Folder M09,Folding and gluing,operational,170
+M10,Folder M10,Folding and gluing,operational,245

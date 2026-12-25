@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD087",
+  "customer_id": "C001",
+  "product_id": "BOX003",
+  "product_description": "Dispatch case Classic",
+  "quantity": 10500,
+  "delivery_city": "Tangier",
+  "delivery_deadline": "2027-03-15",
+  "deadline_inclusive": true,
+  "max_unit_price": 9.79,
+  "currency": "MAD",
+  "transport_included": true
+}

@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD033",
+  "customer_id": "C033",
+  "product_id": "BOX025",
+  "product_description": "Cosmetic mailer Eco",
+  "quantity": 8500,
+  "delivery_city": "Kenitra",
+  "delivery_deadline": "2027-03-14",
+  "deadline_inclusive": true,
+  "max_unit_price": 3.7,
+  "currency": "MAD",
+  "transport_included": true
+}

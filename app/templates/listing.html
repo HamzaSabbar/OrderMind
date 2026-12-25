@@ -1,0 +1,107 @@
+{% set opening = path in ['/', '/orders'] %}
+{% set columns = {
+'/customers':['Account','Customer','City','Priority','Sector','Email'],
+'/products':['SKU','Product','Dimensions (mm)','Board','Boxes / pallet','Standard price'],
+'/prospects':['Company','Contact','Email','Phone'],
+'/drafts':['Draft','Buyer ID','Product','Quantity','Revision','Edited (UTC)'],
+'/evaluations':['Evaluation','Order','Product','Quantity','Saved (UTC)','Recommendation','Actions']
+} %}
+{% set headers = ['Order ID','Customer','Product','Quantity','Deadline','Margin','Recommendation',''] if opening else columns[path] %}
+<section class="card listing">
+{% if path == '/' %}
+  <div class="row"><h2>Opening orders</h2><a class="link" href="/orders">View all {{ total }} {{ icon("arrow") }}</a></div>
+{% elif path in ['/orders','/customers','/products','/prospects'] %}
+  <form class="filters" action="{{ path }}" method="get">
+    <label class="search">Search {{ title|lower }}<span>{{ icon("search") }}<input type="search" name="q" value="{{ q }}" placeholder="{{ 'Order, customer, city or SKU' if opening else 'Search ' ~ title|lower }}" aria-label="Search {{ title|lower }}"></span></label>
+    {% if opening %}
+    <label>Recommendation<select aria-label="Recommendation" name="status">
+      <option value="">All recommendations</option>
+      {% for code,label in decisions.items() %}<option value="{{ code }}" {% if code == filters.status %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select></label>
+    <label>Delivery deadline<input type="date" name="deadline" value="{{ filters.deadline }}" aria-label="Last delivery date"></label>
+    {% endif %}
+    <button class="secondary">Search</button>
+    {% if filters %}<a href="{{ path }}">Clear</a>{% endif %}
+  </form>
+{% endif %}
+{% if rows %}
+<div class="table-wrap">
+  <table aria-label="{{ 'Opening orders' if opening else title }}">
+    <thead><tr>{% for label in headers %}<th>{{ label }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for r in rows %}
+        {% if opening %}
+        <tr data-row="{{ r.order_id }}">
+          <td><button class="order-link" data-open="{{ r.order_id }}">{{ r.order_id }}</button></td>
+          <td><span class="customer"><span class="avatar" aria-hidden="true">{{ r.customer_name[0] }}{{ r.customer_name.split()[-1][0] }}</span>{{ r.customer_name }}</span></td>
+          <td data-title="Product">{{ r.product_id or "Unknown" }}</td>
+          <td data-title="Quantity">{{ "{:,}".format(r.quantity) }}</td>
+          <td data-title="Deadline">{{ r.last_delivery_date.strftime('%d %b %Y') }}</td>
+          <td data-title="Margin">{{ r.opening_margin_pct ~ '%' if r.opening_margin_pct else '—' }}</td>
+          <td>{{ badge(r.recommendation) }}</td>
+          <td>{{ icon("right") }}</td>
+        </tr>
+        {% else %}
+        {% if path == '/products' %}
+          {% set cells = [r.product_id, r.name, [r.length_mm,r.width_mm,r.height_mm]|join(' × '),r.cardboard_type,r.boxes_per_pallet, r.standard_unit_price ~ ' MAD'] %}
+        {% elif path == '/customers' %}
+          {% set cells = [r.customer_id,r.name,r.city,r.priority_level,r.sector,r.email] %}
+        {% elif path == '/prospects' %}
+          {% set cells = [r.company_name,r.contact_name,r.email,r.phone] %}
+        {% elif path == '/drafts' %}
+          {% set edit %}<a class="link" href="/intake?draft={{ r.id }}">Edit {{ (r.id|string)[:8] }}</a>{% endset %}
+          {% set design = r.payload.product or {} %}
+          {% set cells = [edit,r.customer_id or r.prospect_id,design.product_id or r.payload.product_id or design.history_id or design.description,r.payload.quantity,r.revision,r.updated_at.strftime('%d %b %Y · %H:%M')] %}
+        {% else %}
+          {% set inspect %}<button class="order-link" data-evaluation="{{ r.id }}">View {{ (r.id|string)[:8] }}</button>{% endset %}
+          {% set actions %}<a class="link" href="/compare?a={{ r.id }}">Compare</a> · <a class="link" href="/compare?a={{ r.id }}&amp;scenario=1">Scenario</a>{% endset %}
+          {% set cells = [inspect,r.result.order_id|truncate(16,True),r.result.product_id,r.result.quantity,r.created_at.strftime('%d %b %Y · %H:%M'),badge(r.result.recommendation),actions] %}
+        {% endif %}
+        <tr>{% for cell in cells %}<td data-title="{{ headers[loop.index0] }}">{{ cell if cell is defined and cell is not none else '—' }}</td>{% endfor %}</tr>
+        {% endif %}
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="empty">
+  {{ icon(icon_name) }}
+  {% if filters or previous %}<h2>No matching records</h2><a href="{{ path }}">View all</a>
+  {% elif path == '/drafts' %}<h2>No drafts yet</h2><p>Use New order to save your first request.</p>
+  {% elif path == '/evaluations' %}<h2>No saved evaluations</h2><p>Saved draft evaluations will appear here. Previewing a request leaves no history.</p>
+  {% else %}<h2>No {{ title|lower }} yet</h2>{% endif %}
+</div>
+{% endif %}
+{% if path != '/' and (rows or previous) %}
+<div class="row pager">
+  <span>Page {{ number }} {% if opening %} · {{ total }} {{ 'order' if total == 1 else 'orders' }}{% endif %}</span>
+  {% if previous %}<a href="{{ previous }}">Previous</a>{% endif %}
+  {% if following %}<a href="{{ following }}">Next {{ icon("right") }}</a>{% endif %}
+</div>
+{% endif %}
+</section>
+{% if opening %}
+{% for r in rows %}
+{% call dialog(r.order_id, r.order_id ~ ' · ' ~ r.customer_name) %}
+  {{ badge(r.recommendation) }}
+  <p>{{ r.justification }}</p>
+  <h3>Original request</h3>
+  <dl>
+    {{ field('Product',r.product_id) }}{{ field('Boxes',"{:,}".format(r.quantity)) }}
+    {{ field('Destination',r.destination) }}{{ field('Deliver by',r.last_delivery_date.strftime('%d %b %Y')) }}
+    {{ field('Price per box',r.opening_price_mad,' MAD') }}{{ field('Budget per box',r.budget_mad,' MAD') }}
+    {{ field('Estimated arrival',r.opening_arrival) }}{{ field('Margin',r.opening_margin_pct,'%') }}
+  </dl>
+  {% if r.changes %}
+  <h3>Proposed changes</h3>
+  <dl>
+    {{ field('Price per box',r.revised_price_mad,' MAD') }}{{ field('Deliver by',r.revised_deadline) }}
+    {{ field('Shipments',r.revised_drops) }}{{ field('Margin',r.revised_margin_pct,'%') }}
+  </dl>
+  {% endif %}
+  {% if r.approvals %}<h3>Required approvals</h3><p>{{ r.approvals | replace(" | ", " · ") }}</p>{% endif %}
+  <button class="secondary" data-recheck="{{ r.order_id }}">Re-evaluate and view details {{ icon('arrow') }}</button>
+  <a class="link" href="/compare?a={{ r.order_id }}">Compare this order {{ icon("arrow") }}</a>
+{% endcall %}
+{% endfor %}
+{% endif %}

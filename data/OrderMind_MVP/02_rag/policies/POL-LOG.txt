@@ -1,0 +1,16 @@
+Transport and delivery conditions
+Cannelure Ouest   |   Synthetic internal policy
+Document ID POL-LOG   |   Type policy   |   Version 1.0
+Effective 2027-01-01   |   Applies to all accounts unless a signed contract is stricter.
+
+1.0   Delivery boundary
+Count arrival in local calendar dates. “Before” excludes the given date. “By” and “on or before” include it. The last possible day for an exclusive request is the preceding calendar day. Finish unloading during the receiving window.
+
+2.0   Carrier capacity
+Round boxes divided by pallet capacity up per shipment. Routes with the same capacity ID draw on one daily carrier pool. Reserve the total once. A dispatch costs the fixed fee plus the pallet rate times actual pallets. A full-load quote is illustrative for its stated size.
+
+3.0   Changes and appointments
+Use a maximum postponement of three calendar days beyond the last permitted delivery day, reduced by any stricter contract. Obtain written approval before committing. Check the weekly mask, appointment notice, vehicle access, pallet limit and unloading time for every drop.
+
+4.0   Pickup readiness
+Goods completed during a production day can leave the next day. Existing finished inventory can leave on the first pickup date. Use only available lanes. Pallet labels can be added at dispatch. Existing confirmed orders have separate contracted freight outside the spot pools.

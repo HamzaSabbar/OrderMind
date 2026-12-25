@@ -1,0 +1,21 @@
+material_id,name,specifications,unit,standard_unit_cost
+P01,Corrugated sheet P01,"B flute, 430 g/m2, 1200 x 650 mm, kraft liner",sheet,4
+P02,Corrugated sheet P02,"B flute, 440 g/m2, 1100 x 580 mm, kraft liner",sheet,3.35
+P03,Corrugated sheet P03,"C flute, 480 g/m2, 1450 x 820 mm, kraft liner",sheet,5.25
+P04,Corrugated sheet P04,"C flute, 500 g/m2, 1750 x 950 mm, kraft liner",sheet,6.15
+P05,Corrugated sheet P05,"E flute, 360 g/m2, 850 x 490 mm, kraft liner",sheet,2.1
+P06,Corrugated sheet P06,"E flute, 380 g/m2, 980 x 520 mm, kraft liner",sheet,2.6
+P07,Corrugated sheet P07,"BC flute, 720 g/m2, 2050 x 1200 mm, kraft liner",sheet,9.4
+P08,Corrugated sheet P08,"BC flute, 760 g/m2, 2250 x 1250 mm, kraft liner",sheet,11.5
+P09,Corrugated sheet P09,"EB flute, 610 g/m2, 1550 x 900 mm, kraft liner",sheet,6.6
+P10,Corrugated sheet P10,"B flute, 460 g/m2, 1350 x 720 mm, kraft liner",sheet,4.8
+G01,Carton adhesive,"Water based, fast set",kg,12
+G02,High tack adhesive,"Water based, heavy board",kg,15.5
+I01,Black ink,"Water based, K100",kg,42
+I02,Navy ink,"Water based, N22",kg,58
+I03,Green ink,"Water based, G07",kg,53
+I04,Red ink,"Water based, R12",kg,55
+I05,Brown ink,"Water based, B35",kg,44
+S01,Bundle strap,"PP, 9 mm",m,0.31
+S02,Heavy strap,"PP, 12 mm",m,0.45
+S03,Paper band,"Kraft, 35 mm",m,0.36

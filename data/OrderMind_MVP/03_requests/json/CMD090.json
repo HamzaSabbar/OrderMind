@@ -1,0 +1,13 @@
+{
+  "order_id": "CMD090",
+  "customer_id": "C043",
+  "product_id": "BOX009",
+  "product_description": "Appliance case Classic",
+  "quantity": 5000,
+  "delivery_city": "Oujda",
+  "delivery_deadline": "2027-03-21",
+  "deadline_inclusive": true,
+  "max_unit_price": null,
+  "currency": "MAD",
+  "transport_included": false
+}

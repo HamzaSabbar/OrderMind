@@ -1,0 +1,37 @@
+#comparison {display:grid;gap:16px}
+#comparison .card {padding:22px;min-width:0}
+.pair,.compare-tools,#scenario fieldset {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:14px}
+#comparison label {display:grid;gap:6px;font-weight:600;font-size:13px;min-width:0}
+#comparison select,#scenario input {width:100%;font-weight:400}
+.compare-tools {display:flex;align-items:center;flex-wrap:wrap;margin:17px 0}
+.compare-tools label {display:flex!important;align-items:center;margin-left:auto}
+#changes {accent-color:var(--blue);width:17px;height:17px}
+#comparison p {margin-top:10px;font-size:13px}
+#comparison button:disabled {cursor:default}
+#comparison #state:empty,#comparison #failure:empty {display:none}
+#comparison #state {font-size:14px;margin:0}
+#failure {color:#a82736}
+#scenario fieldset {grid-template-columns:repeat(auto-fit,minmax(185px,1fr));border:0;padding:0;margin:20px 0;min-width:0}
+#scenario button {margin:0 6px 6px 0}
+#matrix .row {padding:0;min-height:0;margin-bottom:15px;flex-wrap:wrap}
+#matrix .row span {color:var(--muted);font-size:13px}
+.report-grid {overflow:auto;max-height:68vh}
+#matrix table {table-layout:fixed;min-width:625px;white-space:normal;overflow-wrap:anywhere}
+#matrix :is(th,td) {height:42px;padding:9px 12px}
+#matrix thead th {position:sticky;top:0;background:var(--base);z-index:1;padding-block:0}
+#matrix tbody th {background:white;color:var(--ink);font-size:13px}
+#matrix .group th {background:#edf3ff;color:#214eb7}
+#matrix td:last-child {font-weight:600}
+#matrix .changed td:nth-child(3) {background:#f4f8ff}
+#comparison .badge {white-space:normal}
+@media(max-width:760px) {
+  .pair {grid-template-columns:1fr}
+  #comparison .card {padding:14px}
+  #comparison select,#scenario input {font-size:16px}
+  #matrix table {min-width:0;font-size:12px}
+  #matrix :is(th,td),#matrix tbody th {padding:7px 4px;font-size:12px}
+  #matrix .badge {font-size:11px;padding:3px}
+  #matrix tbody th:not([colspan]) {hyphens:auto}
+  #matrix thead th:first-child {width:28%}
+  .compare-tools label {margin-left:0}
+}

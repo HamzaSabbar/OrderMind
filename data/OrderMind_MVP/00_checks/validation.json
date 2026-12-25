@@ -1,0 +1,86 @@
+{
+  "result": "passed",
+  "sql": {
+    "postgresql": "16.2",
+    "pgvector": "0.6.2",
+    "tables": 23,
+    "rows_compared_to_csv": 15086,
+    "validated_foreign_keys": 36,
+    "views_tested": 4,
+    "row_counts": {
+      "customers": 50,
+      "receiving_sites": 50,
+      "raw_materials": 20,
+      "products": 30,
+      "bill_of_materials": 120,
+      "customer_pricing": 1500,
+      "order_history": 5000,
+      "business_rules": 6,
+      "production_costs": 3,
+      "machines": 10,
+      "production_routing": 258,
+      "setup_times": 6732,
+      "confirmed_orders": 200,
+      "resource_reservations": 150,
+      "inventory": 100,
+      "machine_schedule": 500,
+      "suppliers": 15,
+      "carriers": 10,
+      "purchase_orders": 80,
+      "pending_orders": 100,
+      "documents": 24,
+      "document_chunks": 116,
+      "contract_constraints": 12
+    }
+  },
+  "simulated_apis": {
+    "supplier_example_total_mad": 41500.0,
+    "transport_example_total_mad": 12000.0,
+    "concurrent_requests": 20,
+    "units_requested_each": 15,
+    "pool_size": 100,
+    "successful_holds": 6,
+    "rejected_holds": 14,
+    "unused_pallets": 10
+  },
+  "plant": {
+    "confirmed_orders_checked": 200,
+    "scheduled_operations": 220,
+    "machine_days": 140,
+    "overlaps": 0,
+    "negative_free_bins": 0,
+    "verified_sample_balance": {
+      "BOX001": 9000,
+      "P01": 55000,
+      "G01": 350
+    }
+  },
+  "documents": {
+    "documents_checked": 24,
+    "source_passages_checked": 116,
+    "contract_rows_checked": 12
+  },
+  "requests": {
+    "source_files_checked": 100,
+    "by_format": {
+      "email": 40,
+      "pdf": 30,
+      "json": 30
+    },
+    "units": 1608000,
+    "history_resolutions": 20,
+    "missing_inputs": {
+      "product_id": 6,
+      "transport_included": 4,
+      "max_unit_price": 4
+    },
+    "clarifications": 14,
+    "proposals_above_ceiling": 27
+  },
+  "external": {
+    "offers": 58,
+    "lanes": 1428,
+    "daily_capacity_pools": 170,
+    "sites": 50
+  }
+}
